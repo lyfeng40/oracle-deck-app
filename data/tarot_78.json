@@ -1,0 +1,1171 @@
+[
+  {
+    "id": 0,
+    "code": "ar00",
+    "name_zh": "愚者",
+    "name_en": "The Fool",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "☀",
+    "element": "風",
+    "upright": {
+      "keywords": ["新的開始", "信任直覺", "無畏探索", "歸零重啟"],
+      "traditional": "象徵站在懸崖邊卻充滿信任的靈魂，代表不受既有框架限制的純粹潛能與新旅程的起點。",
+      "coaching_prompt": "如果拿掉『必須萬無一失』的預設條件，現在哪一件小事是你最想立刻跨出第一步的？"
+    },
+    "reversed": {
+      "keywords": ["魯莽衝動", "過度猶豫", "逃避責任", "缺乏規劃"],
+      "traditional": "能量失衡表現為不顧後果的盲目行動，或是因為恐懼未知而遲遲不敢踏出舒適圈。",
+      "coaching_prompt": "你現在的猶豫，究竟是在規避『真實的風險』，還是在逃避『不確定感』？"
+    }
+  },
+  {
+    "id": 1,
+    "code": "ar01",
+    "name_zh": "魔術師",
+    "name_en": "The Magician",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "∞",
+    "element": "風",
+    "upright": {
+      "keywords": ["資源整合", "顯化創造", "專注執行", "具備能力"],
+      "traditional": "桌上備齊火水風土四元素工具，象徵你已擁有解決當前問題所需的全部資源與專業能力。",
+      "coaching_prompt": "盤點你手邊現有的工具與人脈，哪一項資源其實已經足夠啟動，不需要再往外尋找？"
+    },
+    "reversed": {
+      "keywords": ["能量分散", "自我懷疑", "過度包裝", "拖延啟動"],
+      "traditional": "暗示明明有能力卻因心神分散或過度追求完美，導致計畫停留在空想階段。",
+      "coaching_prompt": "你現在是不是同時開了太多戰場？如果這週只能聚焦完成一件事，會是哪一件？"
+    }
+  },
+  {
+    "id": 2,
+    "code": "ar02",
+    "name_zh": "女祭司",
+    "name_en": "The High Priestess",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "☾",
+    "element": "水",
+    "upright": {
+      "keywords": ["內在直覺", "靜觀其變", "深層洞察", "保持界線"],
+      "traditional": "端坐於黑白雙柱之間，提醒你暫停向外尋找答案，安靜下來傾聽身體與潛意識的真實訊號。",
+      "coaching_prompt": "關於這件事，如果先不問別人的意見，你內心深處其實早就知道的答案是什麼？"
+    },
+    "reversed": {
+      "keywords": ["壓抑感受", "過度焦慮", "資訊過載", "忽略警訊"],
+      "traditional": "表示內在聲音被外界雜音淹沒，或是因為害怕面對真相而刻意忽略直覺的提醒。",
+      "coaching_prompt": "最近有哪些外界的聲音或資訊讓你感到心煩？你願意為自己保留多少安靜獨處的時間？"
+    }
+  },
+  {
+    "id": 3,
+    "code": "ar03",
+    "name_zh": "皇后",
+    "name_en": "The Empress",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "♀",
+    "element": "土",
+    "upright": {
+      "keywords": ["豐盛滋養", "感官享受", "溫柔孕育", "自然成長"],
+      "traditional": "象徵大地之母的包容與創造力，代表事務正處於穩定孕育期，適合用耐心與照顧代替強推。",
+      "coaching_prompt": "除了追求效率與產出之外，你最近有好好照顧自己的身體感受與生活品質嗎？"
+    },
+    "reversed": {
+      "keywords": ["過度付出", "能量枯竭", "依賴執著", "忽略自我"],
+      "traditional": "暗示把所有照顧都給了別人或工作，卻忘了留空間滋養自己，導致內在乾涸或控制欲上升。",
+      "coaching_prompt": "你現在承擔的照顧或責任裡，有哪些其實是可以交還給對方自己負責的？"
+    }
+  },
+  {
+    "id": 4,
+    "code": "ar04",
+    "name_zh": "皇帝",
+    "name_en": "The Emperor",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "♈",
+    "element": "火",
+    "upright": {
+      "keywords": ["建立秩序", "理性結構", "穩定掌控", "明確界線"],
+      "traditional": "象徵制度、規則與領導力，提醒你用系統化思維與清晰界線來穩住局面、落實執行。",
+      "coaching_prompt": "如果把這團混亂變成一套可重複執行的標準流程，第一步需要訂下什麼規則？"
+    },
+    "reversed": {
+      "keywords": ["僵化控制", "過度嚴苛", "權威衝突", "缺乏彈性"],
+      "traditional": "代表過度執著於掌控每個細節，或因抗拒既定規則而陷入無謂的權力拉扯。",
+      "coaching_prompt": "你緊抓不放的某個標準或做法，現在究竟是在保護進度，還是在消耗自己與團隊？"
+    }
+  },
+  {
+    "id": 5,
+    "code": "ar05",
+    "name_zh": "教皇",
+    "name_en": "The Hierophant",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "♉",
+    "element": "土",
+    "upright": {
+      "keywords": ["傳統經驗", "導師指引", "體制規範", "價值認同"],
+      "traditional": "代表既有體制、專業傳承與可信賴的指導框架，適合借重前人驗證過的方法穩健推進。",
+      "coaching_prompt": "在這個領域裡，有沒有一位你信任的前輩或既有的成熟框架，可以直接借力而不用重造輪子？"
+    },
+    "reversed": {
+      "keywords": ["打破教條", "盲從壓力", "尋找新路", "價值衝突"],
+      "traditional": "暗示舊有的規範或他人期待已不再適合現階段的你，需要建立屬於自己的判斷準則。",
+      "coaching_prompt": "你現在遵循的某條『應該這麼做』，究竟是你真心認同的價值，還是怕被別人評價？"
+    }
+  },
+  {
+    "id": 6,
+    "code": "ar06",
+    "name_zh": "戀人",
+    "name_en": "The Lovers",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "♊",
+    "element": "風",
+    "upright": {
+      "keywords": ["價值選擇", "真誠連結", "和諧合作", "內外一致"],
+      "traditional": "不僅代表情感或合作夥伴的契合，更核心的意義是「根據內心最高價值做出清醒的選擇」。",
+      "coaching_prompt": "面對眼前的選項，哪一個決定最符合你長期重視的核心價值，而不只是為了討好別人？"
+    },
+    "reversed": {
+      "keywords": ["逃避抉擇", "價值失衡", "溝通錯頻", "內心拉扯"],
+      "traditional": "反映內在想法與外在行動不一致，或是因害怕承擔選邊站的後果而卡在原地。",
+      "coaching_prompt": "你遲遲無法做決定，是不是因為你想同時保有兩個選項的好處，卻不願承擔任何一方的代價？"
+    }
+  },
+  {
+    "id": 7,
+    "code": "ar07",
+    "name_zh": "戰車",
+    "name_en": "The Chariot",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "♋",
+    "element": "水",
+    "upright": {
+      "keywords": ["意志突破", "目標導向", "駕馭矛盾", "全力推進"],
+      "traditional": "戰士駕馭黑白雙獅向前奔馳，象徵透過高度自律與意志力，把矛盾的力量整合成前進動能。",
+      "coaching_prompt": "一旦確認方向正確，這週你願意排除哪些次要干擾，把火力集中攻克最關鍵的目標？"
+    },
+    "reversed": {
+      "keywords": ["方向失控", "用力過猛", "內耗衝突", "急躁受挫"],
+      "traditional": "表示內在理性與情緒正在往反方向拉扯，硬踩油門只會讓自己精疲力竭或偏離軌道。",
+      "coaching_prompt": "現在的卡關是在提醒你『踩煞車重新校準方向』，而不是繼續硬撐著往前衝，你同意嗎？"
+    }
+  },
+  {
+    "id": 8,
+    "code": "ar08",
+    "name_zh": "力量",
+    "name_en": "Strength",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "♌",
+    "element": "火",
+    "upright": {
+      "keywords": ["柔韌勇氣", "情緒穩定", "以柔克剛", "自我接納"],
+      "traditional": "女子溫柔安撫猛獅，象徵真正的力量不是硬碰硬的對抗，而是接納恐懼並穩住內在節奏。",
+      "coaching_prompt": "面對讓你焦慮或抗拒的人事物，如果不用硬抗的方式，溫和而堅定的回應會是什麼樣子？"
+    },
+    "reversed": {
+      "keywords": ["自我懷疑", "情緒潰堤", "過度壓抑", "信心耗損"],
+      "traditional": "暗示近期為了維持表面平靜而過度壓抑真實情緒，導致內在信心動搖或容易被小事引爆。",
+      "coaching_prompt": "你最近是不是對自己太嚴厲了？允許自己承認『我現在有點累』會發生什麼事？"
+    }
+  },
+  {
+    "id": 9,
+    "code": "ar09",
+    "name_zh": "隱者",
+    "name_en": "The Hermit",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "♍",
+    "element": "土",
+    "upright": {
+      "keywords": ["沉澱復盤", "獨立思考", "尋找意義", "向內探索"],
+      "traditional": "手提明燈獨行於雪山，代表主動退一步整理思緒、萃取過往經驗智慧的成熟階段。",
+      "coaching_prompt": "把過去三個月的經驗攤開來看，哪一個重複出現的模式正在提醒你調整節奏？"
+    },
+    "reversed": {
+      "keywords": ["孤立封閉", "過度鑽牛角尖", "拒絕支援", "逃避現實"],
+      "traditional": "提醒獨處過頭可能變成自我封閉，拒絕外界的回饋與協助反而讓盲點放大。",
+      "coaching_prompt": "這件事你一定要一個人硬扛嗎？有哪一位信任的夥伴可以聽你整理一下思緒？"
+    }
+  },
+  {
+    "id": 10,
+    "code": "ar10",
+    "name_zh": "命運之輪",
+    "name_en": "Wheel of Fortune",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "♃",
+    "element": "火",
+    "upright": {
+      "keywords": ["週期轉折", "順勢而為", "契機浮現", "格局改變"],
+      "traditional": "象徵環境與時機正處於動態轉換的關鍵點，提醒你敏銳察覺趨勢變化並順勢接住機會。",
+      "coaching_prompt": "大環境或局勢正在發生什麼變化？如果你不再抗拒這個變動，可以如何順勢借力？"
+    },
+    "reversed": {
+      "keywords": ["重複迴圈", "抗拒改變", "時機未熟", "被動焦慮"],
+      "traditional": "暗示你可能正卡在類似的舊問題迴圈裡，或是對不可控的外在變化感到無力與抗拒。",
+      "coaching_prompt": "仔細看這次遇到的困境，是不是跟過去某次經驗很像？這次你想做出哪一個不同的反應？"
+    }
+  },
+  {
+    "id": 11,
+    "code": "ar11",
+    "name_zh": "正義",
+    "name_en": "Justice",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "♎",
+    "element": "風",
+    "upright": {
+      "keywords": ["客觀衡量", "因果負責", "清晰界線", "誠實面對"],
+      "traditional": "手持寶劍與天平，提醒你抽離情緒濾鏡，根據客觀事實與長遠後果做出負責任的判斷。",
+      "coaching_prompt": "如果把這件事攤在陽光下做客觀損益評估，去掉情緒濾鏡後的事實是什麼？"
+    },
+    "reversed": {
+      "keywords": ["自我批判", "標準失衡", "逃避責任", "委屈不平"],
+      "traditional": "反映內在天平傾斜——不是對自己過度苛責，就是在關係或合作中承擔了不對等的責任。",
+      "coaching_prompt": "在這段關係或任務中，你的付出與回報是否已經嚴重失衡？你打算如何重新劃定界線？"
+    }
+  },
+  {
+    "id": 12,
+    "code": "ar12",
+    "name_zh": "倒吊人",
+    "name_en": "The Hanged Man",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "♆",
+    "element": "水",
+    "upright": {
+      "keywords": ["換位思考", "主動暫停", "放下執念", "視角翻轉"],
+      "traditional": "倒懸卻神情平靜，代表當傳統做法走不通時，主動暫停推進、徹底換一個角度看世界。",
+      "coaching_prompt": "如果把你現在執著的目標暫時放下一週，從完全相反的角度來看，這件事還有什麼可能？"
+    },
+    "reversed": {
+      "keywords": ["無謂犧牲", "拖延停滯", "不甘心放手", "被動等待"],
+      "traditional": "提醒你正在做沒有意義的自我犧牲或硬撐，或是因為不甘心沉沒成本而遲遲不肯止損。",
+      "coaching_prompt": "你現在的忍耐或等待，究竟是在換取有價值的未來，還只是因為不甘心已經投入的成本？"
+    }
+  },
+  {
+    "id": 13,
+    "code": "ar13",
+    "name_zh": "死神",
+    "name_en": "Death",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "♏",
+    "element": "水",
+    "upright": {
+      "keywords": ["徹底斷捨離", "階段結束", "蛻變重生", "騰出空間"],
+      "traditional": "象徵舊結構與舊身分的自然終結，唯有果斷清理不再適用的事物，新生命才有空間進駐。",
+      "coaching_prompt": "在你的工作或生活裡，哪一件已經過期、不再滋養你的事情，現在是時候正式畫下句點了？"
+    },
+    "reversed": {
+      "keywords": ["抗拒轉型", "死守舊習", "恐懼失去", "拖泥帶水"],
+      "traditional": "暗示你心裡明白某個階段已經結束，卻因為害怕未知的真空期而緊抓著舊模式不放。",
+      "coaching_prompt": "如果繼續死守著現在這個已經失去活力的做法，半年後你會付出什麼代價？"
+    }
+  },
+  {
+    "id": 14,
+    "code": "ar14",
+    "name_zh": "節制",
+    "name_en": "Temperance",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "♐",
+    "element": "火",
+    "upright": {
+      "keywords": ["動態平衡", "跨域融合", "溫和調頻", "耐心整合"],
+      "traditional": "天使將兩杯水來回調和，象徵不走極端，透過耐心的溝通與微調，把不同元素整合成新配方。",
+      "coaching_prompt": "在『完全放棄』和『過度用力』之間，這件事有沒有一個可持續執行的中間節奏？"
+    },
+    "reversed": {
+      "keywords": ["作息失衡", "急躁極端", "能量耗散", "缺乏耐心"],
+      "traditional": "反映生活或工作節奏出現明顯失衡，容易在過度投入與徹底擺爛兩個極端之間擺盪。",
+      "coaching_prompt": "檢視你本週的時間與精力分配，哪一塊嚴重超支了？今天能做哪個小調整拉回平衡？"
+    }
+  },
+  {
+    "id": 15,
+    "code": "ar15",
+    "name_zh": "惡魔",
+    "name_en": "The Devil",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "♑",
+    "element": "土",
+    "upright": {
+      "keywords": ["察覺執念", "焦慮綁架", "慣性依賴", "解開鎖鏈"],
+      "traditional": "畫中人脖子上的鎖鏈其實很鬆，象徵困住我們的往往不是外在限制，而是對安全感或認可的執念。",
+      "coaching_prompt": "你以為『我沒有選擇、非做不可』的這件事，其實只要願意承擔哪個後果，你隨時都能轉身離開？"
+    },
+    "reversed": {
+      "keywords": ["掙脫束縛", "看清套路", "戒除內耗", "重奪主權"],
+      "traditional": "代表你開始意識到某個長期消耗你的模式或關係並不健康，正準備鬆開鎖鏈、奪回主導權。",
+      "coaching_prompt": "既然你已經看穿這個習慣或關係在消耗你，今天第一步你要先切斷哪一個觸發點？"
+    }
+  },
+  {
+    "id": 16,
+    "code": "ar16",
+    "name_zh": "高塔",
+    "name_en": "The Tower",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "⚡",
+    "element": "火",
+    "upright": {
+      "keywords": ["打破假象", "突發重整", "結構鬆動", "真實釋放"],
+      "traditional": "閃電擊中建立在脆弱地基上的高塔，象徵突如其來的衝擊打破了原本搖搖欲墜的假象，逼迫真實浮現。",
+      "coaching_prompt": "當原本的計畫被打亂時，這個突發狀況其實幫你提前拆除了哪一個隱藏的地雷？"
+    },
+    "reversed": {
+      "keywords": ["內部震盪", "延遲爆破", "勉強修補", "釋放壓力"],
+      "traditional": "暗示你正試圖用膠帶修補一個早已出現裂痕的結構，或是把劇烈的衝擊轉化為內在的漸進調整。",
+      "coaching_prompt": "與其等問題一次大爆發，現在哪一個小裂痕是你今天就可以主動坦承並修正的？"
+    }
+  },
+  {
+    "id": 17,
+    "code": "ar17",
+    "name_zh": "星星",
+    "name_en": "The Star",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "♒",
+    "element": "風",
+    "upright": {
+      "keywords": ["希望療癒", "平靜信任", "靈感湧現", "長期願景"],
+      "traditional": "風暴過後的寧靜星空，象徵身心逐漸恢復平穩，對未來重新燃起溫柔而堅定的信心。",
+      "coaching_prompt": "拿掉眼前的短期焦慮後，半年後的你會希望自己今天用什麼樣的心態面對這件事？"
+    },
+    "reversed": {
+      "keywords": ["暫時迷惘", "信心低落", "過度理想化", "能量耗竭"],
+      "traditional": "暗示近期付出過多心力導致疲憊，需要重新為自己充電，校準過高或過低的期待。",
+      "coaching_prompt": "你的心理電量現在剩幾格？今天下班後能做哪件純粹滋養自己的小事？"
+    }
+  },
+  {
+    "id": 18,
+    "code": "ar18",
+    "name_zh": "月亮",
+    "name_en": "The Moon",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "♓",
+    "element": "水",
+    "upright": {
+      "keywords": ["迷霧不安", "潛意識投射", "資訊不明", "穿越恐懼"],
+      "traditional": "月光下的道路充滿陰影與未知，提醒你現在的焦慮很多來自腦補與資訊不足，不宜在迷霧中倉促定案。",
+      "coaching_prompt": "你現在最擔心的那個最壞結果，有多少是『客觀事實』，又有多少是『大腦自己編出來的劇本』？"
+    },
+    "reversed": {
+      "keywords": ["迷霧散去", "真相浮現", "走出內耗", "釐清誤解"],
+      "traditional": "象徵模糊不清的局勢開始明朗，隱藏在檯面下的資訊逐漸浮現，內心的不安也隨之消退。",
+      "coaching_prompt": "隨著資訊越來越清楚，有哪些原本讓你緊繃的擔憂，現在已經可以正式放下了？"
+    }
+  },
+  {
+    "id": 19,
+    "code": "ar19",
+    "name_zh": "太陽",
+    "name_en": "The Sun",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "☉",
+    "element": "火",
+    "upright": {
+      "keywords": ["清晰明朗", "純粹喜悅", "正向展現", "活力充沛"],
+      "traditional": "最溫暖光明的能量牌，象徵陰霾散去、方向完全清晰，適合坦率展現自我並享受當下的成果。",
+      "coaching_prompt": "如果這件事不需要想得那麼複雜，用最直接、坦率的方式去做，你的第一步會怎麼走？"
+    },
+    "reversed": {
+      "keywords": ["暫時陰天", "過度樂觀", "能量透支", "忽略細節"],
+      "traditional": "表示大方向依然正向，但可能因為過度樂觀而低估執行細節，或因短暫疲憊而少了點熱情。",
+      "coaching_prompt": "在看似順利的進度背後，有沒有哪一個枯燥但關鍵的細節需要你再花十分鐘確認一次？"
+    }
+  },
+  {
+    "id": 20,
+    "code": "ar20",
+    "name_zh": "審判",
+    "name_en": "Judgement",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "♇",
+    "element": "火",
+    "upright": {
+      "keywords": ["關鍵覺醒", "總結復盤", "回應召喚", "格局升級"],
+      "traditional": "號角吹響喚醒沉睡者，象徵經歷過往試煉後的關鍵覺醒時刻，邀請你放下舊包袱、回應內心真正的呼喚。",
+      "coaching_prompt": "經過這段時間的歷練，你現在看清了什麼以前看不懂的事？你準備好升級自己的做法了嗎？"
+    },
+    "reversed": {
+      "keywords": ["自我批判", "懊悔過去", "逃避決定", "裹足不前"],
+      "traditional": "暗示你一直拿過去的失誤來審判自己，因為害怕再次犯錯而遲遲不敢回應新的機會。",
+      "coaching_prompt": "如果允許自己原諒過去那個『當時資訊不足』的自己，現在你會如何重新出發？"
+    }
+  },
+  {
+    "id": 21,
+    "code": "ar21",
+    "name_zh": "世界",
+    "name_en": "The World",
+    "arcana": "major",
+    "suit": "none",
+    "symbol": "◉",
+    "element": "土",
+    "upright": {
+      "keywords": ["圓滿收尾", "整合完成", "階段達成", "準備進階"],
+      "traditional": "象徵一個完整週期的完成與肯定，所有碎片終於拼湊成有意義的整體，準備邁向下一階段。",
+      "coaching_prompt": "在急著開啟下一個任務之前，你願意如何好好肯定自己在這段期間完成的里程碑？"
+    },
+    "reversed": {
+      "keywords": ["臨門一腳", "尚未結案", "缺乏收尾", "抗拒改變"],
+      "traditional": "提醒還有最後一小塊細節尚未收尾，或者你還沒準備好放下舊身分迎接新階段。",
+      "coaching_prompt": "目前這件事還差最後哪 5% 的收尾動作，就能讓你真正安心地畫下句點？"
+    }
+  },
+{
+    "id": 22, "code": "wa01", "name_zh": "權杖王牌", "name_en": "Ace of Wands", "arcana": "minor", "suit": "wands", "symbol": "🔥", "element": "火",
+    "upright": {
+      "keywords": ["靈感點燃", "行動契機", "熱情啟動", "創造潛能"],
+      "traditional": "雲端伸出手握住發芽權杖，象徵一股純粹的新熱情、靈感或行動機會正要破土而出。",
+      "coaching_prompt": "最近哪一個念頭一想起來就讓你眼睛發亮？這週能做哪個 15 分鐘的小實驗來點燃它？"
+    },
+    "reversed": {
+      "keywords": ["動力受阻", "延遲啟動", "三分鐘熱度", "方向模糊"],
+      "traditional": "暗示熱情尚未找到著力點，或是因為過度猶豫而錯失最佳啟動時機。",
+      "coaching_prompt": "是什麼卡住了你的啟動按鈕？是害怕結果不夠好，還是你其實對這件事沒那麼感興趣？"
+    }
+  },
+  {
+    "id": 23, "code": "wa02", "name_zh": "權杖二", "name_en": "Two of Wands", "arcana": "minor", "suit": "wands", "symbol": "🔥", "element": "火",
+    "upright": {
+      "keywords": ["格局規劃", "跨出舒適圈", "遠見抉擇", "掌握主動"],
+      "traditional": "手捧地球眺望遠方，代表第一階段已經站穩，現在面臨「守成」或「向外擴張」的戰略選擇。",
+      "coaching_prompt": "如果把視野拉高到未來一年，你現在安於現狀的穩定，會不會反而限制了你的成長空間？"
+    },
+    "reversed": {
+      "keywords": ["害怕未知", "畫地自限", "計畫空轉", "猶豫不決"],
+      "traditional": "反映對未知領域的恐懼讓你遲遲不敢跨出城牆，停留在反覆空想卻沒有實際行動。",
+      "coaching_prompt": "你現在擔心的最壞情況，如果真的發生了，你手邊有哪些資源可以接住自己？"
+    }
+  },
+  {
+    "id": 24, "code": "wa03", "name_zh": "權杖三", "name_en": "Three of Wands", "arcana": "minor", "suit": "wands", "symbol": "🔥", "element": "火",
+    "upright": {
+      "keywords": ["初步成效", "遠眺布局", "資源到位", "等待回報"],
+      "traditional": "船隻已揚帆出海，象徵前期播種與規劃已正式啟動，正站在高處觀察局勢並準備擴大合作。",
+      "coaching_prompt": "既然第一波行動已經送出去了，接下來在等待回饋的這段期間，你可以先預備哪一項下一步資源？"
+    },
+    "reversed": {
+      "keywords": ["進度延宕", "預期落空", "視野受限", "溝通落差"],
+      "traditional": "暗示推進過程中遇到預期外的延遲，或與外部夥伴的步調尚未對齊，需要重新校準期望。",
+      "coaching_prompt": "面對目前的進度延遲，哪些部分是你可以主動調整策略的，哪些只是需要多給一點時間？"
+    }
+  },
+  {
+    "id": 25, "code": "wa04", "name_zh": "權杖四", "name_en": "Four of Wands", "arcana": "minor", "suit": "wands", "symbol": "🔥", "element": "火",
+    "upright": {
+      "keywords": ["階段慶祝", "穩定歸屬", "和諧共鳴", "安全基地"],
+      "traditional": "花環搭建的穩固結構，代表完成一個階段性里程碑，適合放鬆享受成果並與夥伴共享喜悅。",
+      "coaching_prompt": "你最近完成了一件值得肯定的事，今天打算用什麼具體的方式好好犒賞自己、休息一下？"
+    },
+    "reversed": {
+      "keywords": ["缺乏歸屬", "過渡期不安", "忽略儀式感", "內部小摩擦"],
+      "traditional": "提醒你可能一直忙著趕路卻忘了為階段成果收尾，或是在人際互動中少了點安心感。",
+      "coaching_prompt": "在忙碌的任務之間，你有多久沒有給自己一段「單純享受當下、不談工作」的喘息時間了？"
+    }
+  },
+  {
+    "id": 26, "code": "wa05", "name_zh": "權杖五", "name_en": "Five of Wands", "arcana": "minor", "suit": "wands", "symbol": "🔥", "element": "火",
+    "upright": {
+      "keywords": ["觀點碰撞", "良性競爭", "腦力激盪", "雜音干擾"],
+      "traditional": "五人手持權杖交錯，象徵不同意見與想法的激烈碰撞，雖顯混亂但往往能激盪出更好的解法。",
+      "coaching_prompt": "眼前的意見分歧或內心拉扯，其實是在幫你看見哪一個原本沒想到的盲點？"
+    },
+    "reversed": {
+      "keywords": ["逃避衝突", "內耗僵局", "無謂爭執", "精力分散"],
+      "traditional": "暗示陷入沒有建設性的意氣之爭，或是為了維持表面和氣而把真正該討論的問題壓下來。",
+      "coaching_prompt": "這場爭論或內耗裡，哪些雜音其實根本不重要、你可以直接抽身不奉陪？"
+    }
+  },
+  {
+    "id": 27, "code": "wa06", "name_zh": "權杖六", "name_en": "Six of Wands", "arcana": "minor", "suit": "wands", "symbol": "🔥", "element": "火",
+    "upright": {
+      "keywords": ["公開肯定", "凱旋勝利", "自信展現", "正向回饋"],
+      "traditional": "頭戴桂冠騎馬歸來，象徵努力獲得眾人看見與認可，是一個值得大方接受讚美的勝利時刻。",
+      "coaching_prompt": "當別人肯定你的表現時，你能否坦然收下這份讚美，而不是急著說「沒有啦我還差得遠」？"
+    },
+    "reversed": {
+      "keywords": ["渴望認可", "落差失落", "過度在意評價", "短暫低潮"],
+      "traditional": "提醒你可能把自我價值過度綁定在外部掌聲上，一旦沒得到預期回饋就容易自我懷疑。",
+      "coaching_prompt": "如果沒有任何觀眾或掌聲，這件事本身對你而言還具備什麼意義？"
+    }
+  },
+  {
+    "id": 28, "code": "wa07", "name_zh": "權杖七", "name_en": "Seven of Wands", "arcana": "minor", "suit": "wands", "symbol": "🔥", "element": "火",
+    "upright": {
+      "keywords": ["堅守立場", "居高臨下", "捍衛界線", "勇氣迎戰"],
+      "traditional": "站在高處迎戰下方挑戰者，代表你其實佔有優勢位置，只要堅定立場就能守住成果。",
+      "coaching_prompt": "面對外界的質疑或臨時插隊的需求，哪一條核心原則是你今天必須堅定守住、不能退讓的？"
+    },
+    "reversed": {
+      "keywords": ["防備過度", "疲於奔命", "自我懷疑", "退讓妥協"],
+      "traditional": "反映你把所有人都當成假想敵，處於高度緊繃的防禦狀態，反而讓自己精力耗竭。",
+      "coaching_prompt": "你現在這麼用力防禦的這件事，真的有人在攻擊你嗎，還是你對自己要求太高了？"
+    }
+  },
+  {
+    "id": 29, "code": "wa08", "name_zh": "權杖八", "name_en": "Eight of Wands", "arcana": "minor", "suit": "wands", "symbol": "🔥", "element": "火",
+    "upright": {
+      "keywords": ["快速推進", "訊息湧入", "順風加速", "果斷行動"],
+      "traditional": "八根權杖齊飛落地，象徵阻力已經清除，事情進入高速發展期，適合趁勝追擊、快速決斷。",
+      "coaching_prompt": "現在局勢正在加速，哪一件你已經準備好的事，適合趁這股順風車今天就直接發出去？"
+    },
+    "reversed": {
+      "keywords": ["節奏失控", "溝通誤會", "急躁出錯", "行程卡頓"],
+      "traditional": "暗示訊息傳遞過快導致誤解，或是因為同時處理太多急件而亂了陣腳。",
+      "coaching_prompt": "在這麼快的節奏裡，哪一個訊息或決定需要你先按下暫停鍵、多花五分鐘確認細節？"
+    }
+  },
+  {
+    "id": 30, "code": "wa09", "name_zh": "權杖九", "name_en": "Nine of Wands", "arcana": "minor", "suit": "wands", "symbol": "🔥", "element": "火",
+    "upright": {
+      "keywords": ["韌性堅持", "最後一哩路", "經驗防備", "穩住陣腳"],
+      "traditional": "頭纏繃帶仍緊握權杖，象徵歷經考驗後雖然疲憊但已累積豐富經驗，距離終點只剩最後一步。",
+      "coaching_prompt": "你已經走過最困難的 90% 了，最後這段路你需要什麼樣的支援，讓自己不用靠硬撐走完？"
+    },
+    "reversed": {
+      "keywords": ["精疲力竭", "草木皆兵", "拒絕求助", "固執硬撐"],
+      "traditional": "提醒過度防備與長期緊繃已讓身心到達臨界點，是時候放下戒心、允許自己休息或求助。",
+      "coaching_prompt": "如果繼續用現在這種『全部自己扛』的方式撐下去，下週你的身心狀態會變成什麼樣子？"
+    }
+  },
+  {
+    "id": 31, "code": "wa10", "name_zh": "權杖十", "name_en": "Ten of Wands", "arcana": "minor", "suit": "wands", "symbol": "🔥", "element": "火",
+    "upright": {
+      "keywords": ["責任超載", "獨自扛起", "壓力沉重", "即將卸貨"],
+      "traditional": "雙手抱滿十根木杖低頭前行，象徵你攬下了過多責任，雖然快到終點但已遮蔽了前方的視線。",
+      "coaching_prompt": "看看你手上抱著的十件事，哪兩三根木杖其實可以現在就放下來、委派出去或延後處理？"
+    },
+    "reversed": {
+      "keywords": ["學會放手", "卸下重擔", "重新分配", "崩潰邊緣"],
+      "traditional": "代表你終於意識到不可能一個人扛下所有事，開始學習斷捨離、交接任務與釋放壓力。",
+      "coaching_prompt": "放掉『如果我不做就沒人能做好』的念頭後，你今天最想先卸下哪一項多餘的責任？"
+    }
+  },
+  {
+    "id": 32, "code": "wa11", "name_zh": "權杖侍者", "name_en": "Page of Wands", "arcana": "minor", "suit": "wands", "symbol": "🔥", "element": "火",
+    "upright": {
+      "keywords": ["好奇探索", "好消息傳來", "新手心態", "創意火花"],
+      "traditional": "年輕人專注端詳權杖，象徵帶著好奇心與玩心去嘗試新事物，不預設限制反而能發現驚喜。",
+      "coaching_prompt": "如果把這件讓你感到壓力的大事，當成一場「好奇心小實驗」來玩，你會怎麼開始？"
+    },
+    "reversed": {
+      "keywords": ["注意力分散", "缺乏耐心", "空想不練", "情緒化反應"],
+      "traditional": "暗示點子很多但缺乏持續深耕的耐心，遇到一點小挫折就想換下一個目標。",
+      "coaching_prompt": "你現在想跳去的新點子，是真的更有價值，還是只是想逃避目前專案裡枯燥的執行期？"
+    }
+  },
+  {
+    "id": 33, "code": "wa12", "name_zh": "權杖騎士", "name_en": "Knight of Wands", "arcana": "minor", "suit": "wands", "symbol": "🔥", "element": "火",
+    "upright": {
+      "keywords": ["行動派", "熱情衝刺", "大膽突破", "說做就做"],
+      "traditional": "策馬奔騰的火元素行動者，象徵強大的執行爆發力與敢於冒險的魄力，適合快速打開局面。",
+      "coaching_prompt": "這件事已經想得夠久了，今天哪一個「立刻動手做」的動作能直接打破現在的停滯？"
+    },
+    "reversed": {
+      "keywords": ["衝動行事", "有始無終", "急躁冒進", "忽略風險"],
+      "traditional": "提醒行動速度超過思考深度，容易因為一時興起而做出事後後悔的決定。",
+      "coaching_prompt": "在按下發送鍵或做出承諾之前，先深呼吸三次：這個決定明天早上醒來你還會滿意嗎？"
+    }
+  },
+  {
+    "id": 34, "code": "wa13", "name_zh": "權杖王后", "name_en": "Queen of Wands", "arcana": "minor", "suit": "wands", "symbol": "🔥", "element": "火",
+    "upright": {
+      "keywords": ["自信魅力", "溫暖領導", "獨立自主", "感染力"],
+      "traditional": "手持向日葵與權杖的王后，象徵兼具熱情、自信與溫暖包容的成熟能量，能自然吸引資源。",
+      "coaching_prompt": "當你不再刻意討好任何人、單純展現自己最擅長與熱愛的一面時，會發生什麼事？"
+    },
+    "reversed": {
+      "keywords": ["自信動搖", "情緒敏感", "控制欲強", "能量耗盡"],
+      "traditional": "暗示內在安全感暫時下滑，容易過度在意他人眼光，或用強勢外表掩飾內心的疲憊。",
+      "coaching_prompt": "最近是不是花太多力氣在照顧別人的情緒與期待？今天把能量收回來照顧自己好嗎？"
+    }
+  },
+  {
+    "id": 35, "code": "wa14", "name_zh": "權杖國王", "name_en": "King of Wands", "arcana": "minor", "suit": "wands", "symbol": "🔥", "element": "火",
+    "upright": {
+      "keywords": ["遠見領袖", "格局掌控", "果斷決策", "引領方向"],
+      "traditional": "成熟駕馭火元素的領導者，代表你已具備全局視野與擔當力，能整合團隊把願景化為現實。",
+      "coaching_prompt": "站在這件事的最高決策者角度來看，你最該抓緊的核心方向是什麼，哪些細節該授權出去？"
+    },
+    "reversed": {
+      "keywords": ["獨斷專行", "缺乏耐心", "高壓期待", "急功近利"],
+      "traditional": "提醒過度追求速度與掌控可能讓周遭人感到壓迫，需要多聽取不同角度的聲音。",
+      "coaching_prompt": "在推進目標的過程中，你是否給自己或夥伴設下了過於嚴苛、缺乏緩衝的標準？"
+    }
+  },
+  {
+    "id": 36, "code": "cu01", "name_zh": "聖杯王牌", "name_en": "Ace of Cups", "arcana": "minor", "suit": "cups", "symbol": "💧", "element": "水",
+    "upright": {
+      "keywords": ["情感湧現", "內心敞開", "靈感滋潤", "新的連結"],
+      "traditional": "滿溢的聖杯象徵情感、同理心與直覺的全新開啟，適合用真誠與柔軟的心去迎接新關係或創作。",
+      "coaching_prompt": "如果允許自己放下防備，現在生活中有哪一份善意、靈感或情感連結正等著你接納？"
+    },
+    "reversed": {
+      "keywords": ["情緒壓抑", "內心乾涸", "自我封閉", "情感疲乏"],
+      "traditional": "暗示近期理性過度運作而忽略了內在感受，需要停下來為自己的情緒水杯重新注水。",
+      "coaching_prompt": "你有多久沒有好好覺察自己的真實情緒了？今天能做哪件讓心裡覺得「被滋潤」的小事？"
+    }
+  },
+  {
+    "id": 37, "code": "cu02", "name_zh": "聖杯二", "name_en": "Two of Cups", "arcana": "minor", "suit": "cups", "symbol": "💧", "element": "水",
+    "upright": {
+      "keywords": ["平等互惠", "真誠共鳴", "夥伴默契", "和解連結"],
+      "traditional": "兩人舉杯交換心意，象徵建立在尊重與平等基礎上的深度連結、合作夥伴關係或內在和解。",
+      "coaching_prompt": "在這段合作或關係裡，如何讓雙方的需求都能被看見，創造一個真正雙贏的對話？"
+    },
+    "reversed": {
+      "keywords": ["溝通失衡", "期望落差", "關係疏離", "內外矛盾"],
+      "traditional": "反映雙方的付出或認知出現不對等，或是自己的理智與情感正在互相拉扯。",
+      "coaching_prompt": "這段關係或合作中，有沒有哪個沒說出口的委屈正在慢慢拉開彼此的距離？"
+    }
+  },
+  {
+    "id": 38, "code": "cu03", "name_zh": "聖杯三", "name_en": "Three of Cups", "arcana": "minor", "suit": "cups", "symbol": "💧", "element": "水",
+    "upright": {
+      "keywords": ["同儕支持", "歡聚分享", "團隊協作", "情感共鳴"],
+      "traditional": "三位夥伴舉杯歡慶，象徵友善的支持系統、團隊合作帶來的喜悅，以及與志同道合者交流的能量。",
+      "coaching_prompt": "最近有哪幾位朋友或夥伴總能帶給你輕鬆與能量？這週約他們聊聊天或分享近況吧！"
+    },
+    "reversed": {
+      "keywords": ["社交疲乏", "過度迎合", "小團體雜音", "缺乏獨處"],
+      "traditional": "暗示近期花太多精力在外部社交或配合團體節奏，反而失去了與自己獨處的空間。",
+      "coaching_prompt": "在熱鬧的互動之後，你心裡其實需要多少安靜獨處的時間來重新充電？"
+    }
+  },
+  {
+    "id": 39, "code": "cu04", "name_zh": "聖杯四", "name_en": "Four of Cups", "arcana": "minor", "suit": "cups", "symbol": "💧", "element": "水",
+    "upright": {
+      "keywords": ["內在沉思", "倦怠冷感", "忽略新機", "重新評估"],
+      "traditional": "坐於樹下盯著眼前三個杯子，卻沒看見雲端遞來的第四個杯子，象徵因倦怠或執著而忽略眼前的機會。",
+      "coaching_prompt": "你現在覺得「沒什麼好期待的」這件事，是不是因為你只盯著舊模式，而沒看見旁邊的新選項？"
+    },
+    "reversed": {
+      "keywords": ["走出倦怠", "重新敞開", "看見轉機", "恢復動力"],
+      "traditional": "代表你準備好從內在封閉或無聊感中走出來，開始願意抬頭看看周遭出現的新可能。",
+      "coaching_prompt": "既然已經厭倦了現在的停滯感，今天你願意對哪一個新的邀請或嘗試說聲「好，試試看」？"
+    }
+  },
+  {
+    "id": 40, "code": "cu05", "name_zh": "聖杯五", "name_en": "Five of Cups", "arcana": "minor", "suit": "cups", "symbol": "💧", "element": "水",
+    "upright": {
+      "keywords": ["失落哀悼", "聚焦缺憾", "忽略擁有", "轉身契機"],
+      "traditional": "黑衣人低頭看著打翻的三個杯子，卻忘了身後還有兩個完好的杯子，提醒你允許自己悲傷，但別忘了轉身。",
+      "coaching_prompt": "在為失去或不如預期的部分感到惋惜之後，轉過身看看：你手邊還握有哪些完好無缺的資源？"
+    },
+    "reversed": {
+      "keywords": ["接納現實", "走出低潮", "看見希望", "情緒復原"],
+      "traditional": "象徵你已經逐漸消化了失落感，開始願意轉過身去珍惜還留著的事物並重新出發。",
+      "coaching_prompt": "這段不如預期的經驗教會了你什麼？帶著這個收穫往前走，你的下一步會更踏實。"
+    }
+  },
+  {
+    "id": 41, "code": "cu06", "name_zh": "聖杯六", "name_en": "Six of Cups", "arcana": "minor", "suit": "cups", "symbol": "💧", "element": "水",
+    "upright": {
+      "keywords": ["純真善意", "懷舊滋養", "單純快樂", "溫柔照顧"],
+      "traditional": "孩童在陽光下分享花朵，象徵不帶算計的純粹善意、美好的過往回憶，以及找回單純的快樂。",
+      "coaching_prompt": "小時候或過去最單純讓你開心的那件小事是什麼？今天能不能把那個單純的樂趣找回來？"
+    },
+    "reversed": {
+      "keywords": ["沉溺過去", "抗拒長大", "過度理想化", "濾鏡失真"],
+      "traditional": "提醒過度美化過去可能讓你難以適應當下的現實變化，需要用更成熟的角度看待現在。",
+      "coaching_prompt": "你懷念的究竟是過去那件事本身，還是當時那個「不用承擔這麼多責任」的狀態？"
+    }
+  },
+  {
+    "id": 42, "code": "cu07", "name_zh": "聖杯七", "name_en": "Seven of Cups", "arcana": "minor", "suit": "cups", "symbol": "💧", "element": "水",
+    "upright": {
+      "keywords": ["選項過多", "美好幻想", "迷惘分散", "需要聚焦"],
+      "traditional": "雲端浮現七個裝滿不同誘惑的杯子，象徵想像力豐富但選項太多，容易陷入白日夢而無法落地。",
+      "coaching_prompt": "眼前這一大堆「看起來都很好」的想法裡，哪一個才是真正能落地、且你願意付出代價執行的？"
+    },
+    "reversed": {
+      "keywords": ["看清現實", "果斷聚焦", "破除幻想", "務實選擇"],
+      "traditional": "代表迷霧散去，你終於不再被不切實際的幻想迷惑，準備好選出一個務實目標專注執行。",
+      "coaching_prompt": "砍掉所有不切實際的備案後，留下來的那個唯一核心選項是什麼？"
+    }
+  },
+  {
+    "id": 43, "code": "cu08", "name_zh": "聖杯八", "name_en": "Eight of Cups", "arcana": "minor", "suit": "cups", "symbol": "💧", "element": "水",
+    "upright": {
+      "keywords": ["主動離開", "追尋深層意義", "告別舒適圈", "內在召喚"],
+      "traditional": "轉身離開堆疊整齊的八個杯子走向高山，象徵雖然現狀還不錯，但心裡知道該去尋找更有意義的追求。",
+      "coaching_prompt": "在別人眼裡「已經很不錯」的現況裡，你心裡其實早就察覺少了哪一塊真正重要的東西？"
+    },
+    "reversed": {
+      "keywords": ["猶豫不決", "害怕離開", "滯留消耗", "逃避改變"],
+      "traditional": "暗示你明知某段關係或環境已經無法滋養你，卻因為害怕未知或習慣依賴而遲遲不敢轉身。",
+      "coaching_prompt": "是什麼恐懼讓你留在一個已經不再適合你的位置上？如果跨出這一步，最壞會怎樣？"
+    }
+  },
+  {
+    "id": 44, "code": "cu09", "name_zh": "聖杯九", "name_en": "Nine of Cups", "arcana": "minor", "suit": "cups", "symbol": "💧", "element": "水",
+    "upright": {
+      "keywords": ["心想事成", "內在滿足", "感恩豐盛", "自我肯定"],
+      "traditional": "雙手抱胸微笑坐於九個聖杯前，象徵願望達成與深層的自我滿足，提醒你好好享受當下的豐盛。",
+      "coaching_prompt": "盤點你現在擁有的生活與成就，哪三件事是你五年前曾經非常渴望、如今已經實現的？"
+    },
+    "reversed": {
+      "keywords": ["外在滿足內心空虛", "過度追求享樂", "貪心不足", "期待落差"],
+      "traditional": "提醒外在條件的堆疊未必能填滿內在空虛，需要問問自己真正渴望的深層價值是什麼。",
+      "coaching_prompt": "當你追求下一個目標時，是出於「內心的喜悅」，還是為了填補某種不安全感？"
+    }
+  },
+  {
+    "id": 45, "code": "cu10", "name_zh": "聖杯十", "name_en": "Ten of Cups", "arcana": "minor", "suit": "cups", "symbol": "💧", "element": "水",
+    "upright": {
+      "keywords": ["情感圓滿", "和諧歸屬", "長期幸福", "內外共融"],
+      "traditional": "彩虹下的家庭與十個聖杯，象徵情感與生活達到長期穩定的和諧狀態，彼此支持且充滿歸屬感。",
+      "coaching_prompt": "對你而言，最理想的「生活與工作和諧狀態」長什麼樣子？今天能往那個畫面靠近哪一小步？"
+    },
+    "reversed": {
+      "keywords": ["表面和諧", "家庭或團隊張力", "價值觀摩擦", "期待過高"],
+      "traditional": "暗示為了維持表面上的圓滿而壓抑了真實的溝通需求，需要誠實面對關係中的小裂痕。",
+      "coaching_prompt": "在親近的關係或團隊裡，有沒有哪個真實想法被你為了「維持和氣」而刻意隱藏了？"
+    }
+  },
+  {
+    "id": 46, "code": "cu11", "name_zh": "聖杯侍者", "name_en": "Page of Cups", "arcana": "minor", "suit": "cups", "symbol": "💧", "element": "水",
+    "upright": {
+      "keywords": ["直覺訊息", "溫柔靈感", "感性創意", "敞開心扉"],
+      "traditional": "少年驚喜看著杯中跳出的小魚，象徵意想不到的感性靈感、直覺提示或溫柔的好消息正在靠近。",
+      "coaching_prompt": "最近腦海裡閃過哪一個「沒什麼邏輯但很有感覺」的靈感？別急著用理性否定它，先記下來看看！"
+    },
+    "reversed": {
+      "keywords": ["情緒化", "過度敏感", "逃避現實", "玻璃心"],
+      "traditional": "提醒情緒容易受外界小事波動，或因為過度沉浸在幻想中而逃避眼前的實際問題。",
+      "coaching_prompt": "現在讓你覺得受傷或委屈的那句話，是對方真的有惡意，還是剛好踩到了你敏感的點？"
+    }
+  },
+  {
+    "id": 47, "code": "cu12", "name_zh": "聖杯騎士", "name_en": "Knight of Cups", "arcana": "minor", "suit": "cups", "symbol": "💧", "element": "水",
+    "upright": {
+      "keywords": ["跟隨內心", "溫柔推進", "創意提案", "真誠表達"],
+      "traditional": "手捧聖杯優雅前行的騎士，象徵跟隨內心的熱情與美感去行動，用真誠與同理心打動他人。",
+      "coaching_prompt": "如果這件事不只講求冷冰冰的效率，而是加入一點你的溫度與美感，會變得多不一樣？"
+    },
+    "reversed": {
+      "keywords": ["情緒用事", "不切實際", "逃避衝突", "承諾難兌現"],
+      "traditional": "暗示容易被一時的浪漫或情緒衝昏頭，做出過度理想化卻缺乏執行力的承諾。",
+      "coaching_prompt": "在答應這個邀約或合作之前，先抽離情緒濾鏡：你實際的時間與精力真的負擔得起嗎？"
+    }
+  },
+  {
+    "id": 48, "code": "cu13", "name_zh": "聖杯王后", "name_en": "Queen of Cups", "arcana": "minor", "suit": "cups", "symbol": "💧", "element": "水",
+    "upright": {
+      "keywords": ["深度同理", "情緒涵容", "直覺智慧", "溫柔支持"],
+      "traditional": "凝視華麗聖杯的王后，象徵極高的情緒覺察力與同理心，能安穩接住自己與他人的情緒波動。",
+      "coaching_prompt": "面對現在的情緒波動，如果像一位溫柔的傾聽者一樣陪伴自己，你會對自己說什麼？"
+    },
+    "reversed": {
+      "keywords": ["情緒界線模糊", "過度共情內耗", "情緒勒索", "忽略自我需求"],
+      "traditional": "提醒過度吸收他人的負面情緒而忘了設立心理界線，導致自己陷入無謂的情緒消耗。",
+      "coaching_prompt": "你現在背負的焦慮或難過，有多少是「別人的情緒」，被你誤以為是自己的責任了？"
+    }
+  },
+  {
+    "id": 49, "code": "cu14", "name_zh": "聖杯國王", "name_en": "King of Cups", "arcana": "minor", "suit": "cups", "symbol": "💧", "element": "水",
+    "upright": {
+      "keywords": ["情緒成熟", "定海神針", "慈悲與理性並存", "從容應對"],
+      "traditional": "寶座安穩浮於波濤之上，象徵即使外在環境風浪不斷，內在依然保持平靜、理性且富有同理心。",
+      "coaching_prompt": "在這場風波裡，如果由內在最冷靜、成熟且慈悲的你來掌舵，你會如何回應眼前的局面？"
+    },
+    "reversed": {
+      "keywords": ["情緒壓抑", "冷漠疏離", "暗自內傷", "操控情緒"],
+      "traditional": "暗示外表看似冷靜鎮定，實則把所有情緒都壓進心底深處，長期下來容易造成身心緊繃。",
+      "coaching_prompt": "你是不是習慣在別人面前扮演「情緒穩定、沒事的大人」？現在找個安全的地方讓自己釋放一下吧。"
+    }
+  },
+
+{
+    "id": 50, "code": "sw01", "name_zh": "寶劍王牌", "name_en": "Ace of Swords", "arcana": "minor", "suit": "swords", "symbol": "⚔️", "element": "風",
+    "upright": {
+      "keywords": ["思想突破", "真相大白", "清晰決斷", "心智力量"],
+      "traditional": "雲端伸出手緊握直立寶劍，劍頂戴著桂冠，象徵心智上的重大突破、看清真相並做出無畏的理智決斷。",
+      "coaching_prompt": "如果拋開所有情緒與人情包袱，單純用客觀事實與長遠理智來看，最正確的決斷是什麼？"
+    },
+    "reversed": {
+      "keywords": ["思緒混亂", "言詞過激", "決策盲目", "缺乏清晰"],
+      "traditional": "暗示思想陷入混亂或偏執，或是做出的決策缺乏事實根據，容易傷人傷己。",
+      "coaching_prompt": "你現在是不是急著下結論？有沒有哪些關鍵資訊你還沒查證，只是憑直覺或情緒在猜測？"
+    }
+  },
+  {
+    "id": 51, "code": "sw02", "name_zh": "寶劍二", "name_en": "Two of Swords", "arcana": "minor", "suit": "swords", "symbol": "⚔️", "element": "風",
+    "upright": {
+      "keywords": ["進退維谷", "蒙眼權衡", "僵局觀望", "內在防禦"],
+      "traditional": "蒙眼女子雙手交叉持劍，代表陷入兩難抉擇，不願面對真相或試圖用理智壓抑情感來維持暫時的平衡。",
+      "coaching_prompt": "你遲遲不做選擇，究竟是在保護自己免受傷害，還是只是在拖延面對必然的現實？"
+    },
+    "reversed": {
+      "keywords": ["拆下蒙眼", "看清現實", "打破僵局", "被迫表態"],
+      "traditional": "象徵再也無法逃避，蒙眼布被揭開，必須面對真實的事實並做出實質的抉擇。",
+      "coaching_prompt": "既然真相已經藏不住了，現在雖然有些痛苦，但哪一個行動能讓你真正解開這個僵局？"
+    }
+  },
+  {
+    "id": 52, "code": "sw03", "name_zh": "寶劍三", "name_en": "Three of Swords", "arcana": "minor", "suit": "swords", "symbol": "⚔️", "element": "風",
+    "upright": {
+      "keywords": ["心碎悲傷", "言語傷害", "接納痛楚", "清醒破局"],
+      "traditional": "三把劍直穿心臟，象徵遭遇情感失落、背叛或刺耳的真相，提醒你悲傷是真切的，需要溫柔陪伴自己。",
+      "coaching_prompt": "痛楚提醒了你什麼對你才是真正重要的？允許自己悲傷，這是心靈自我復原的必經之路。"
+    },
+    "reversed": {
+      "keywords": ["走出傷痛", "釋懷和解", "壓抑痛苦", "心結漸解"],
+      "traditional": "代表最煎熬的時期已經過去，傷口開始癒合，或是提醒你別再重複咀嚼過往的傷害。",
+      "coaching_prompt": "這道傷口已經發生了，現在你願意如何給自己一個擁抱，停止用過去的遺憾懲罰現在的自己？"
+    }
+  },
+  {
+    "id": 53, "code": "sw04", "name_zh": "寶劍四", "name_en": "Four of Swords", "arcana": "minor", "suit": "swords", "symbol": "⚔️", "element": "風",
+    "upright": {
+      "keywords": ["主動休戰", "退思沉澱", "身心修復", "暫停回應"],
+      "traditional": "騎士合掌安臥於墓石之上，象徵在心智或身體耗竭後，主動抽離、休養生息以儲備未來的力量。",
+      "coaching_prompt": "世界不會因為你暫停一天而崩塌。今天能為自己安排一個完全不思考、不回覆的『心智停機期』嗎？"
+    },
+    "reversed": {
+      "keywords": ["重返戰場", "結束休整", "過度焦慮", "強行開工"],
+      "traditional": "代表修整結束準備重啟，但也可能暗示在身心尚未完全復原前就急著投入戰局，容易再次耗竭。",
+      "coaching_prompt": "你的身體和精神真的準備好了嗎？還是因為害怕落後、停不下來而勉強自己開工？"
+    }
+  },
+  {
+    "id": 54, "code": "sw05", "name_zh": "寶劍五", "name_en": "Five of Swords", "arcana": "minor", "suit": "swords", "symbol": "⚔️", "element": "風",
+    "upright": {
+      "keywords": ["慘勝雙輸", "意氣之爭", "劃清界線", "自私競爭"],
+      "traditional": "勝者收劍而笑，敗者掩面離去，象徵雖然贏了口舌或爭執，卻輸了關係與信任，是一場不值得的勝利。",
+      "coaching_prompt": "爭出個對錯勝負，對你長遠的目標真的有幫助嗎？還是你只是想證明『我是對的』？"
+    },
+    "reversed": {
+      "keywords": ["停火止損", "放下爭端", "看清代價", "修復關係"],
+      "traditional": "象徵認清無謂爭執的代價，願意主動休戰、放下執念，尋求和解或體面退出爭端。",
+      "coaching_prompt": "與其繼續消耗在沒有建設性的拉扯中，現在你可以主動退後一步，把能量留給自己嗎？"
+    }
+  },
+  {
+    "id": 55, "code": "sw06", "name_zh": "寶劍六", "name_en": "Six of Swords", "arcana": "minor", "suit": "swords", "symbol": "⚔️", "element": "風",
+    "upright": {
+      "keywords": ["低調渡過", "逐步轉移", "療癒過渡", "尋求平靜"],
+      "traditional": "船伕載著婦孺與插滿寶劍的船航向彼岸，代表帶著傷痕與未解問題主動離開混亂，航向安全平靜的過渡期。",
+      "coaching_prompt": "雖然現在還不是最完美狀態，但你正朝向更安全、更安靜的地方前進，你願意信任這個過渡節奏嗎？"
+    },
+    "reversed": {
+      "keywords": ["卡在半途", "不願離開", "舊問題復燃", "進退兩難"],
+      "traditional": "暗示過渡受阻，或是心裡依然牽絆著過去的混亂，導致無法全心投入新階段。",
+      "coaching_prompt": "是什麼在拉扯著你回頭看？有沒有哪一件過去的包袱，是你一邊前行卻一邊緊抓不放的？"
+    }
+  },
+  {
+    "id": 56, "code": "sw07", "name_zh": "寶劍七", "name_en": "Seven of Swords", "arcana": "minor", "suit": "swords", "symbol": "⚔️", "element": "風",
+    "upright": {
+      "keywords": ["巧取暗盤", "非傳統策略", "隱藏動機", "獨立防範"],
+      "traditional": "男子抱走五把劍，回頭看著留下的兩把劍，象徵不正面迎敵、採用取巧或隱密的獨立策略，也提醒提防欺瞞。",
+      "coaching_prompt": "在這個局勢裡，有沒有什麼細節是不能擺到檯面上說的？你是在保護自己，還是在規避承諾？"
+    },
+    "reversed": {
+      "keywords": ["秘密曝光", "回歸坦誠", "策略失靈", "承認現實"],
+      "traditional": "暗示取巧的做法被識破，或是良心不安、決定放棄旁門左道，回歸坦率、光明正大的溝通。",
+      "coaching_prompt": "如果把所有牌面都攤開來直白溝通，雖然一開始有點尷尬，會不會反而讓你覺得最輕鬆？"
+    }
+  },
+  {
+    "id": 57, "code": "sw08", "name_zh": "寶劍八", "name_en": "Eight of Swords", "arcana": "minor", "suit": "swords", "symbol": "⚔️", "element": "風",
+    "upright": {
+      "keywords": ["自我設限", "思維牢籠", "畫地自限", "盲目無助"],
+      "traditional": "女子被蒙眼綑綁置於劍叢中，但腳下並非絕路，繩索亦鬆動，象徵困住你的並非外在現實，而是大腦的恐懼牢籠。",
+      "coaching_prompt": "如果摘掉『我辦不到、我別無選擇』的蒙眼布，現在你其實可以立刻邁開步伐做的一件小事是什麼？"
+    },
+    "reversed": {
+      "keywords": ["看清盲點", "打破限制", "自我解套", "重獲自由"],
+      "traditional": "代表意識覺醒，看清原本以為的限制只是自己嚇自己，開始鬆綁思維、主動尋求出路。",
+      "coaching_prompt": "你終於發現牢籠的門其實沒鎖了。現在，你最想朝哪個方向走出去？"
+    }
+  },
+  {
+    "id": 58, "code": "sw09", "name_zh": "寶劍九", "name_en": "Nine of Swords", "arcana": "minor", "suit": "swords", "symbol": "⚔️", "element": "風",
+    "upright": {
+      "keywords": ["夜不能寐", "過度焦慮", "噩夢自責", "精神內耗"],
+      "traditional": "人深夜坐起掩面，九把劍橫懸牆上，象徵強大的心理壓力與焦慮，大腦在深夜無限放大恐懼，多數擔憂並非事實。",
+      "coaching_prompt": "在黑暗中盤旋的恐懼，如果寫在紙上、放在白天的陽光下看，它真正發生的機率到底有多少？"
+    },
+    "reversed": {
+      "keywords": ["噩夢初醒", "走出陰霾", "尋求傾訴", "焦慮減輕"],
+      "traditional": "象徵最折磨的內耗期已經觸底，理智重新回歸，願意將擔憂說出口，尋求外在支持與釐清事實。",
+      "coaching_prompt": "把這個折磨你的焦慮找一個信任的人聊聊，或者寫下來，別讓它在深夜獨自啃噬你。"
+    }
+  },
+  {
+    "id": 59, "code": "sw10", "name_zh": "寶劍十", "name_en": "Ten of Swords", "arcana": "minor", "suit": "swords", "symbol": "⚔️", "element": "風",
+    "upright": {
+      "keywords": ["觸底破產", "徹底終結", "無路可退", "黎明將至"],
+      "traditional": "人俯臥地上身插十劍，但遠方天際已露微光，象徵痛苦、失敗或舊模式已達極致，再也沒有更壞的可能，唯有重生。",
+      "coaching_prompt": "既然最壞的局面已經發生、最無力的事已成定局，現在你終於可以徹底放手、從零開始了，對嗎？"
+    },
+    "reversed": {
+      "keywords": ["觸底反彈", "餘波蕩漾", "死裡逃生", "勉強復甦"],
+      "traditional": "代表災難過後的逐步重建，雖然心有餘悸，但生命力與新希望正在悄悄復甦。",
+      "coaching_prompt": "風暴過後，廢墟中還留下了什麼？那將是你重新建立更穩固地基的最珍貴起點。"
+    }
+  },
+  {
+    "id": 60, "code": "sw11", "name_zh": "寶劍侍者", "name_en": "Page of Swords", "arcana": "minor", "suit": "swords", "symbol": "⚔️", "element": "風",
+    "upright": {
+      "keywords": ["敏銳警覺", "蒐集資訊", "求知探索", "心智防備"],
+      "traditional": "年輕人持劍警惕環顧，象徵敏銳的觀察力、批判性思考與探索精神，也提醒保持警覺、多方查證資訊。",
+      "coaching_prompt": "在行動之前，你還需要蒐集哪些客觀事實？帶著好奇心與客觀觀察，不要急著下定論。"
+    },
+    "reversed": {
+      "keywords": ["言多必失", "捕風捉影", "口角是非", "過度偏執"],
+      "traditional": "暗示資訊不對稱、八卦流言干擾，或是言辭過於刻薄刺人，因過度防備而對周遭產生敵意。",
+      "coaching_prompt": "你聽到的消息是事實，還是別人的主觀揣測？說出口之前，這句話真的有必要、且帶著善意嗎？"
+    }
+  },
+  {
+    "id": 61, "code": "sw12", "name_zh": "寶劍騎士", "name_en": "Knight of Swords", "arcana": "minor", "suit": "swords", "symbol": "⚔️", "element": "風",
+    "upright": {
+      "keywords": ["破局衝鋒", "雷厲風行", "直言不諱", "理智推進"],
+      "traditional": "騎士持劍迎風狂奔，象徵心智與言行極具穿透力，敢於直言、解決複雜難題，追求速度與效率。",
+      "coaching_prompt": "現在局勢需要你拿出魄力、快刀斬亂麻，哪一個關鍵痛點需要你立刻切入解決？"
+    },
+    "reversed": {
+      "keywords": ["急躁冒進", "口無遮攔", "缺乏耐性", "思慮不周"],
+      "traditional": "提醒速度太快忽略了人情與周遭感受，言詞過於犀利傷人，或是一頭栽進尚未看清的危險中。",
+      "coaching_prompt": "衝得太快時，你是不是把周遭夥伴或細節甩在身後了？停一秒鐘看看有沒有踩錯方向？"
+    }
+  },
+  {
+    "id": 62, "code": "sw13", "name_zh": "寶劍王后", "name_en": "Queen of Swords", "arcana": "minor", "suit": "swords", "symbol": "⚔️", "element": "風",
+    "upright": {
+      "keywords": ["獨立冷靜", "洞悉真相", "言詞犀利", "客觀界線"],
+      "traditional": "端坐持劍的王后，神情冷峻高貴，象徵歷經風霜後的理智與智慧，絕不被情緒綁架，直指核心事實。",
+      "coaching_prompt": "如果把所有情感糾葛與委屈抽離，用最冷靜、成熟且尊重事實的智慧來看，現在最公正的做法是什麼？"
+    },
+    "reversed": {
+      "keywords": ["冷酷苛刻", "防備心重", "酸言酸語", "情緒孤立"],
+      "traditional": "提醒理智過頭可能變成刻薄、批判與情感疏離，用帶刺的外殼防衛內心的脆弱。",
+      "coaching_prompt": "你保護自己的那道冰冷高牆，在擋住傷害的同時，是不是也把溫暖與協助隔絕在外了？"
+    }
+  },
+  {
+    "id": 63, "code": "sw14", "name_zh": "寶劍國王", "name_en": "King of Swords", "arcana": "minor", "suit": "swords", "symbol": "⚔️", "element": "風",
+    "upright": {
+      "keywords": ["權威智慧", "客觀公正", "邏輯嚴密", "公正裁決"],
+      "traditional": "手持寶劍端坐正面的國王，象徵心智最高成熟度，依據真理、制度與嚴謹邏輯做出不偏不倚的決策。",
+      "coaching_prompt": "作為這件事的最高裁決者，如果必須對所有人事物一視同仁、秉公處理，最穩固的原則是什麼？"
+    },
+    "reversed": {
+      "keywords": ["冷血專斷", "偏執控制", "濫用心智", "苛察秋毫"],
+      "traditional": "暗示過度執著於冷冰冰的條規、缺乏人情彈性，或是用權威與精明壓制不同意見。",
+      "coaching_prompt": "規則是死的人是活的，在制度與理智之外，有沒有哪一絲同理與人性關懷是你目前忽略的？"
+    }
+  },
+  {
+    "id": 64, "code": "pe01", "name_zh": "錢幣王牌", "name_en": "Ace of Pentacles", "arcana": "minor", "suit": "pentacles", "symbol": "🪙", "element": "土",
+    "upright": {
+      "keywords": ["物質契機", "實質收穫", "健康財富", "奠定基礎"],
+      "traditional": "雲端伸出巨手捧著厚實金幣，下方是繁茂花園，象徵實質資源、財富機會、健康改善或穩固計畫的新起點。",
+      "coaching_prompt": "現在有一個能帶來實質、長遠回報的具體機會，你願意投入時間與精力去好好經營它嗎？"
+    },
+    "reversed": {
+      "keywords": ["機會流失", "投資停滯", "基礎不穩", "貪圖速成"],
+      "traditional": "暗示時機未成熟、資金資源未到位，或是過於急功近利而忽略了長遠地基的搭建。",
+      "coaching_prompt": "這項計畫的實際地基穩固嗎？你有沒有因為急著看到成果，而忽略了最基本的細節準備？"
+    }
+  },
+  {
+    "id": 65, "code": "pe02", "name_zh": "錢幣二", "name_en": "Two of Pentacles", "arcana": "minor", "suit": "pentacles", "symbol": "🪙", "element": "土",
+    "upright": {
+      "keywords": ["多工平衡", "靈活周轉", "動態調節", "適應變化"],
+      "traditional": "雜耍藝人在波濤前靈活轉動兩枚金幣，象徵在多重任務、工作與生活、收支之間保持彈性與動態平衡。",
+      "coaching_prompt": "同時處理多件事雖然忙碌，但你正掌握著節奏。今天哪一個環節需要多一點彈性與幽默感？"
+    },
+    "reversed": {
+      "keywords": ["顧此失彼", "財務吃緊", "精力失控", "疲於奔命"],
+      "traditional": "反映生活或財務槓桿拉得太緊，多工處理已經失控，隨時可能掉球，需要重新排出優先順序。",
+      "coaching_prompt": "你現在同時雜耍了太多顆球，哪一顆即使掉到地上也不會碎？先把它放下來吧。"
+    }
+  },
+  {
+    "id": 66, "code": "pe03", "name_zh": "錢幣三", "name_en": "Three of Pentacles", "arcana": "minor", "suit": "pentacles", "symbol": "🪙", "element": "土",
+    "upright": {
+      "keywords": ["專業協作", "工匠精神", "團隊認可", "實力展現"],
+      "traditional": "石匠、僧侶與設計師在教堂中討論圖紙，象徵跨領域專業協作、技能獲得認可，穩健打造高品質成果。",
+      "coaching_prompt": "在目前的合作或專案中，你的專業價值如何與夥伴優勢互補，共同砌出最穩固的成果？"
+    },
+    "reversed": {
+      "keywords": ["溝通不良", "缺乏默契", "技術瑕疵", "各自為政"],
+      "traditional": "暗示團隊內部權責不清、各自為政，或是執行品質粗糙，缺乏對細節的專注與敬重。",
+      "coaching_prompt": "大家是否在同一個頻率上？今天能不能開誠布公對齊一下目標與分工標準？"
+    }
+  },
+  {
+    "id": 67, "code": "pe04", "name_zh": "錢幣四", "name_en": "Four of Pentacles", "arcana": "minor", "suit": "pentacles", "symbol": "🪙", "element": "土",
+    "upright": {
+      "keywords": ["守成保守", "緊抓不放", "財務安全", "缺乏流動"],
+      "traditional": "男子緊抱金幣踩在腳下、頂在頭上，象徵追求極致的安全感與守成，但也因害怕失去而變得僵化保守。",
+      "coaching_prompt": "你緊抓不放的某個做法、職位或資源，究竟是真正帶給你安全感，還是在限制你的可能性？"
+    },
+    "reversed": {
+      "keywords": ["學會鬆手", "開支失控", "打破僵化", "願意投資"],
+      "traditional": "象徵願意打破封閉狀態、鬆開雙手讓資源流動，但也可能暗示財務防禦失守、開銷過度。",
+      "coaching_prompt": "在緊抓不放與徹底放縱之間，如何讓資源與精力健康流動，而不是死守著恐懼？"
+    }
+  },
+  {
+    "id": 68, "code": "pe05", "name_zh": "錢幣五", "name_en": "Five of Pentacles", "arcana": "minor", "suit": "pentacles", "symbol": "🪙", "element": "土",
+    "upright": {
+      "keywords": ["匱乏焦慮", "困境孤立", "忽略求助", "雪中送炭"],
+      "traditional": "風雪中蹣跚走過教堂彩繪窗外的傷者，象徵遭遇實質或心靈匱乏，但溫暖與支援就在身旁，只是未曾抬頭看見。",
+      "coaching_prompt": "你現在感到的無助與匱乏，是真的沒有出路，還是你因為自尊心而拒絕向身邊的溫暖求助？"
+    },
+    "reversed": {
+      "keywords": ["走出困境", "資源回溫", "接受援助", "重建希望"],
+      "traditional": "代表最艱難的物質或心靈低谷已經過去，開始尋得援助、看見出路，重拾生活的溫暖與信心。",
+      "coaching_prompt": "當援助之手伸過來時，大方地握住它吧，這是生命對你的支持，你值得這份溫柔。"
+    }
+  },
+  {
+    "id": 69, "code": "pe06", "name_zh": "錢幣六", "name_en": "Six of Pentacles", "arcana": "minor", "suit": "pentacles", "symbol": "🪙", "element": "土",
+    "upright": {
+      "keywords": ["慷慨互助", "資源分配", "善意回報", "平等給予"],
+      "traditional": "商人手持天平施予救濟，象徵有能力的給予、資源的合理流動，或在對等健康的合作中各取所需。",
+      "coaching_prompt": "在給予與接受的天平上，你現在扮演什麼角色？如何讓這份流動既體面、又長久？"
+    },
+    "reversed": {
+      "keywords": ["不對等付出", "附帶條件的給予", "自私吝嗇", "權力失衡"],
+      "traditional": "提醒施與受失衡，或是給予背後帶有控制欲與期望回報，或是在關係中被單方面索取。",
+      "coaching_prompt": "你的付出是否讓你感到委屈或被消耗？這份善意背後是否夾雜了『想被認可』的隱藏動機？"
+    }
+  },
+  {
+    "id": 70, "code": "pe07", "name_zh": "錢幣七", "name_en": "Seven of Pentacles", "arcana": "minor", "suit": "pentacles", "symbol": "🪙", "element": "土",
+    "upright": {
+      "keywords": ["耐心耕耘", "評估收成", "反思復盤", "長線投資"],
+      "traditional": "農夫扶鋤端詳結實累累的作物，象徵前期努力已見成果，此時不宜急躁收割，需冷靜評估下一步方向。",
+      "coaching_prompt": "回顧你過去累積的成果，哪些做法確實有效？現在需要做什麼調整，才能讓收成更長遠？"
+    },
+    "reversed": {
+      "keywords": ["急躁浮躁", "投資失利", "半途而廢", "回報不如預期"],
+      "traditional": "暗示缺乏耐心、急於求成導致前功盡棄，或是發現長期投入的方向回報不合預期，感到沮喪。",
+      "coaching_prompt": "如果方向真的錯了，及時止損並不丟臉；如果是時間未到，你願意多給自己一點耐心嗎？"
+    }
+  },
+  {
+    "id": 71, "code": "pe08", "name_zh": "錢幣八", "name_en": "Eight of Pentacles", "arcana": "minor", "suit": "pentacles", "symbol": "🪙", "element": "土",
+    "upright": {
+      "keywords": ["專注匠心", "技能磨練", "持之以恆", "踏實積累"],
+      "traditional": "工匠專注雕琢一枚枚金幣，象徵心無旁騖的專注、職人精神與紮實的基本功積累，一分耕耘一分收穫。",
+      "coaching_prompt": "今天把注意力收回到手邊最微小、最基礎的工作細節上，用專注與敬重完成它。"
+    },
+    "reversed": {
+      "keywords": ["枯燥倦怠", "投機取巧", "眼高手低", "缺乏專注"],
+      "traditional": "暗示對重複的工作產生倦怠，或是試圖走捷徑而犧牲品質，或因目標模糊而失去磨練的耐心。",
+      "coaching_prompt": "你現在的倦怠是在提醒你需要休息調整，還是你心浮氣躁、想一步登天？"
+    }
+  },
+  {
+    "id": 72, "code": "pe09", "name_zh": "錢幣九", "name_en": "Nine of Pentacles", "arcana": "minor", "suit": "pentacles", "symbol": "🪙", "element": "土",
+    "upright": {
+      "keywords": ["獨立豐盛", "優雅自足", "生活品味", "辛勞回報"],
+      "traditional": "貴婦立於繁茂莊園中，手托獵鷹，象徵靠自身努力獲得財務獨立與生活餘裕，享受高雅而自足的成果。",
+      "coaching_prompt": "你靠自己努力站穩了腳跟，今天能用什麼方式，好好享受你應得的優雅與生活餘裕？"
+    },
+    "reversed": {
+      "keywords": ["表面光鮮", "過度消費", "犧牲自由", "孤立疏離"],
+      "traditional": "提醒可能為了維持光鮮的外表而過度開支，或是雖然物質豐盛，內心卻感到孤獨與不自由。",
+      "coaching_prompt": "如果褪去那些外在的名牌與標籤，你內心深處感到真正自由與豐盛的是什麼？"
+    }
+  },
+  {
+    "id": 73, "code": "pe10", "name_zh": "錢幣十", "name_en": "Ten of Pentacles", "arcana": "minor", "suit": "pentacles", "symbol": "🪙", "element": "土",
+    "upright": {
+      "keywords": ["世代傳承", "家族基業", "長遠穩固", "豐厚積累"],
+      "traditional": "老人、家庭、孩童與獵犬齊聚拱門下，十枚金幣交織，象徵物質與精神財富的長遠傳承、家族與社群穩固歸屬。",
+      "coaching_prompt": "你現在正在建立的事業、家庭或習慣，有哪些是具備長期傳承價值、能福澤後代的？"
+    },
+    "reversed": {
+      "keywords": ["家庭糾紛", "傳統束縛", "資產危機", "重物輕情"],
+      "traditional": "暗示因金錢或利益分配引發爭端，或是被家族、體制的傳統期待綁架，失去個人自由。",
+      "coaching_prompt": "在追求長遠穩定的同時，你是否因為過於看重物質安全感，而忽略了家人夥伴的情感連結？"
+    }
+  },
+  {
+    "id": 74, "code": "pe11", "name_zh": "錢幣侍者", "name_en": "Page of Pentacles", "arcana": "minor", "suit": "pentacles", "symbol": "🪙", "element": "土",
+    "upright": {
+      "keywords": ["務實學習", "新計畫起步", "專注積累", "勤勉研究"],
+      "traditional": "少年雙手托金幣專注研究，象徵帶著虛心踏實的求知態度，開始一項有回報潛力的新學業、技能或投資。",
+      "coaching_prompt": "面對這項新計畫或學問，你願意像個謙遜的學徒一樣，從最基本的馬步一步步練起嗎？"
+    },
+    "reversed": {
+      "keywords": ["眼高手低", "缺乏耐心", "浪費資源", "拖延怠惰"],
+      "traditional": "暗示缺乏落地的執行力，計畫停留在紙上談兵，或是學了新技能卻不肯花時間實踐。",
+      "coaching_prompt": "你是不是想得太多、動手太少？今天先做一個最基礎的練習，把理論變成實踐。"
+    }
+  },
+  {
+    "id": 75, "code": "pe12", "name_zh": "錢幣騎士", "name_en": "Knight of Pentacles", "arcana": "minor", "suit": "pentacles", "symbol": "🪙", "element": "土",
+    "upright": {
+      "keywords": ["極致務實", "穩健推進", "敬業負責", "按部就班"],
+      "traditional": "騎士騎著重裝黑馬立於耕地，手中穩穩端著金幣，代表最可靠、最注重細節與耐力的執行者，不求快但求穩。",
+      "coaching_prompt": "不求速成、不走捷徑。如果用最踏實、最按部就班的節奏來做，你今天的每日進度是什麼？"
+    },
+    "reversed": {
+      "keywords": ["僵化怠惰", "過度保守", "缺乏遠見", "墨守成規"],
+      "traditional": "提醒過於求穩可能變成拖延與墨守成規，抗拒任何改變，導致進度陷入僵化停滯。",
+      "coaching_prompt": "你現在的堅持，是真的在負責，還是因為害怕改變而躲在舊習慣裡？"
+    }
+  },
+  {
+    "id": 76, "code": "pe13", "name_zh": "錢幣王后", "name_en": "Queen of Pentacles", "arcana": "minor", "suit": "pentacles", "symbol": "🪙", "element": "土",
+    "upright": {
+      "keywords": ["豐盛滋養", "務實照料", "安定富足", "生活智慧"],
+      "traditional": "王后坐於繁花寶座上，懷抱金幣，身旁有野兔奔跑，象徵兼具物質管理能力與母性滋養的成熟智慧，照顧生活起居。",
+      "coaching_prompt": "除了完成工作，今天如何為自己或身邊的人創造一個舒適、溫飽、安心的生活環境？"
+    },
+    "reversed": {
+      "keywords": ["過度操心", "物質焦慮", "依賴控制", "忽略自我生活"],
+      "traditional": "暗示對物質或日常瑣事過度擔憂、神經緊繃，或試圖用物質照顧來控制家人夥伴，忽略自身需求。",
+      "coaching_prompt": "你是不是把心操得太碎了？相信身邊的人有能力照顧自己，放鬆一點，先安頓好自己。"
+    }
+  },
+  {
+    "id": 77, "code": "pe14", "name_zh": "錢幣國王", "name_en": "King of Pentacles", "arcana": "minor", "suit": "pentacles", "symbol": "🪙", "element": "土",
+    "upright": {
+      "keywords": ["豐盛大成", "商業實力", "穩固帝國", "可靠擔當"],
+      "traditional": "身披葡萄藤華服、手握權杖與金幣的國王，象徵物質、事業與資源掌控的最高成就，具備穩健的長期眼光與守護力。",
+      "coaching_prompt": "站在全盤資源掌控者的角度，如何用最穩重、最對得起長遠利益的決策，守護你手頭的成果？"
+    },
+    "reversed": {
+      "keywords": ["唯利是圖", "頑固僵化", "金錢焦慮", "重物輕情"],
+      "traditional": "提醒過度看重金錢、利益或頭銜，變得自私專斷、墨守成規，或因害怕失去物質地位而緊繃內耗。",
+      "coaching_prompt": "這件事除了金錢與地位的考量之外，還有什麼更深層的情感與精神價值值得你守護？"
+    }
+  }
+]
