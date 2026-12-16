@@ -122,6 +122,81 @@
       -ms-overflow-style: none;
       scrollbar-width: none;
     }
+
+    /* 專屬列印 / PDF 匯出樣式（省墨白底黑字、隱藏按鈕、自動分頁） */
+    @media print {
+      @page {
+        margin: 14mm;
+      }
+
+      body {
+        background: #ffffff !important;
+        color: #111827 !important;
+        font-size: 12pt !important;
+        line-height: 1.55 !important;
+      }
+
+      header,
+      #view-rainbow,
+      #view-tarot,
+      #view-journal,
+      .custom-deck-view,
+      #toast,
+      .no-print {
+        display: none !important;
+      }
+
+      main {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+
+      #view-handbook {
+        display: block !important;
+      }
+
+      #view-handbook .glass-panel,
+      .handbook-item,
+      .handbook-guide {
+        background: #ffffff !important;
+        color: #111827 !important;
+        border: 1px solid #d1d5db !important;
+        box-shadow: none !important;
+        backdrop-filter: none !important;
+      }
+
+      #view-handbook h2,
+      #view-handbook h3,
+      #view-handbook h4,
+      #view-handbook p,
+      #view-handbook span,
+      #view-handbook div {
+        color: #111827 !important;
+      }
+
+      .handbook-muted {
+        color: #4b5563 !important;
+      }
+
+      .handbook-badge {
+        background: #f3f4f6 !important;
+        color: #111827 !important;
+        border: 1px solid #9ca3af !important;
+      }
+
+      .handbook-prompt-box {
+        background: #f9fafb !important;
+        border: 1px solid #d1d5db !important;
+      }
+
+      .handbook-item,
+      .handbook-guide {
+        break-inside: avoid;
+        page-break-inside: avoid;
+        margin-bottom: 12pt !important;
+      }
+    }
   </style>
 </head>
 <body class="antialiased selection:bg-[#d4af37]/30 selection:text-[#f5f2eb]">
@@ -143,14 +218,17 @@
       </div>
 
       <!-- 分頁切換膠囊 -->
-      <nav class="flex bg-[#0e0e12] p-1.5 rounded-xl border border-[#d4af37]/25 self-start sm:self-auto w-full sm:w-auto gap-1">
-        <button onclick="switchTab('rainbow')" id="tab-btn-rainbow" class="tab-btn flex-1 sm:flex-initial px-4 py-2 rounded-lg text-sm font-medium transition-all bg-[#d4af37]/15 text-[#d4af37] border border-[#d4af37]/40 cursor-pointer">
+      <nav id="main-nav" class="flex flex-wrap bg-[#0e0e12] p-1.5 rounded-xl border border-[#d4af37]/25 self-start sm:self-auto w-full sm:w-auto gap-1">
+        <button onclick="switchTab('rainbow')" id="tab-btn-rainbow" class="tab-btn flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-sm font-medium transition-all bg-[#d4af37]/15 text-[#d4af37] border border-[#d4af37]/40 cursor-pointer">
           每日彩虹
         </button>
-        <button onclick="switchTab('tarot')" id="tab-btn-tarot" class="tab-btn flex-1 sm:flex-initial px-4 py-2 rounded-lg text-sm font-medium transition-all text-[#f5f2eb]/60 hover:text-[#f5f2eb] border border-transparent cursor-pointer">
+        <button onclick="switchTab('tarot')" id="tab-btn-tarot" class="tab-btn flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-sm font-medium transition-all text-[#f5f2eb]/60 hover:text-[#f5f2eb] border border-transparent cursor-pointer">
           塔羅解惑
         </button>
-        <button onclick="switchTab('journal')" id="tab-btn-journal" class="tab-btn flex-1 sm:flex-initial px-4 py-2 rounded-lg text-sm font-medium transition-all text-[#f5f2eb]/60 hover:text-[#f5f2eb] border border-transparent cursor-pointer">
+        <button onclick="switchTab('handbook')" id="tab-btn-handbook" class="tab-btn flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-sm font-medium transition-all text-[#f5f2eb]/60 hover:text-[#f5f2eb] border border-transparent cursor-pointer">
+          牌義手冊
+        </button>
+        <button onclick="switchTab('journal')" id="tab-btn-journal" class="tab-btn flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-sm font-medium transition-all text-[#f5f2eb]/60 hover:text-[#f5f2eb] border border-transparent cursor-pointer">
           覺察日記 <span id="journal-count" class="ml-1 text-xs opacity-75">(0)</span>
         </button>
       </nav>
@@ -337,6 +415,63 @@
 
       <div id="journal-list" class="space-y-4">
         <!-- 動態載入日記卡片 -->
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: 牌義手冊 ==================== -->
+    <section id="view-handbook" class="hidden space-y-7">
+      <div class="glass-panel rounded-2xl p-6 sm:p-8 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+          <div>
+            <h2 class="font-serif-tc text-2xl text-[#f5f2eb] font-bold tracking-widest">靜謐牌卡百科手冊與使用指南</h2>
+            <p class="handbook-muted text-base text-[#f5f2eb]/70 mt-2 leading-relaxed">完整收錄偉特塔羅 78 張雙軌牌義與彩虹光語 245 句心理教練提問，支援即時檢索與離線 PDF 列印。</p>
+          </div>
+          <button onclick="printHandbook()" class="no-print shrink-0 px-5 py-2.5 rounded-xl bg-gradient-to-r from-[#e3c35c] to-[#d4af37] text-[#070709] font-semibold text-sm shadow-lg shadow-[#d4af37]/15 hover:brightness-105 active:scale-[0.98] transition-all cursor-pointer">
+            🖨 列印 / 匯出 PDF 手冊
+          </button>
+        </div>
+
+        <!-- 使用說明指南 -->
+        <div class="handbook-guide grid grid-cols-1 md:grid-cols-3 gap-4 pt-2 border-t border-[#d4af37]/15">
+          <div class="p-4 rounded-xl bg-[#070709] border border-[#d4af37]/20 space-y-1.5">
+            <h3 class="font-serif-tc text-sm font-bold tracking-widest text-[#d4af37]">01｜抽牌儀式與提問原則</h3>
+            <p class="handbook-muted text-sm text-[#f5f2eb]/75 leading-relaxed">先深呼吸三次讓思緒沉澱。避免二元是非題（「會不會成功？」），改問盲點探索（「我忽略了什麼？」「此刻需要調整什麼？」）。</p>
+          </div>
+          <div class="p-4 rounded-xl bg-[#070709] border border-[#d4af37]/20 space-y-1.5">
+            <h3 class="font-serif-tc text-sm font-bold tracking-widest text-[#d4af37]">02｜正逆位雙軌解讀原則</h3>
+            <p class="handbook-muted text-sm text-[#f5f2eb]/75 leading-relaxed">正位代表能量順暢展現；逆位並非凶兆，而是能量內縮、過度或受阻的提醒，適合搭配「心理教練提問」向內校準。</p>
+          </div>
+          <div class="p-4 rounded-xl bg-[#070709] border border-[#d4af37]/20 space-y-1.5">
+            <h3 class="font-serif-tc text-sm font-bold tracking-widest text-[#d4af37]">03｜AI 教練深度追問</h3>
+            <p class="handbook-muted text-sm text-[#f5f2eb]/75 leading-relaxed">抽牌後可點擊「一鍵複製完整解牌 Prompt」，直接貼給 Gemini，結合你的實際情境拆解盲點與下一步小行動。</p>
+          </div>
+        </div>
+
+        <!-- 搜尋與篩選控制列（列印時隱藏） -->
+        <div class="no-print space-y-4 pt-2 border-t border-[#d4af37]/15">
+          <div class="flex flex-col sm:flex-row gap-3">
+            <input type="text" id="handbook-search-input" oninput="setHandbookSearch(this.value)" placeholder="搜尋牌名、關鍵字、脈輪顏色、牌義或教練提問..." class="flex-1 bg-[#070709] border border-[#d4af37]/25 rounded-xl px-4 py-2.5 text-base text-[#f5f2eb] placeholder-[#f5f2eb]/35 focus:outline-none focus:border-[#d4af37]/60 transition-colors" />
+            <div class="inline-flex p-1 rounded-xl bg-[#070709] border border-[#d4af37]/30 self-start">
+              <button type="button" onclick="setHandbookDeck('all')" data-hdeck="all" class="hdeck-btn px-3 py-1.5 rounded-lg text-xs font-medium transition-all cursor-pointer bg-[#d4af37]/20 text-[#d4af37] border border-[#d4af37]/40">全部</button>
+              <button type="button" onclick="setHandbookDeck('tarot')" data-hdeck="tarot" class="hdeck-btn px-3 py-1.5 rounded-lg text-xs font-medium transition-all cursor-pointer text-[#f5f2eb]/60 hover:text-[#f5f2eb] border border-transparent">塔羅 78 張</button>
+              <button type="button" onclick="setHandbookDeck('rainbow')" data-hdeck="rainbow" class="hdeck-btn px-3 py-1.5 rounded-lg text-xs font-medium transition-all cursor-pointer text-[#f5f2eb]/60 hover:text-[#f5f2eb] border border-transparent">彩虹 245 句</button>
+            </div>
+          </div>
+
+          <!-- 子分類篩選 -->
+          <div id="handbook-subfilters" class="flex flex-wrap items-center gap-2">
+            <!-- 動態生成大牌/四元素與七脈輪篩選膠囊 -->
+          </div>
+
+          <div class="flex items-center justify-between text-xs text-[#f5f2eb]/55">
+            <span id="handbook-result-count">顯示 0 筆資料</span>
+            <button type="button" onclick="resetHandbookFilters()" class="text-[#d4af37]/80 hover:text-[#d4af37] underline underline-offset-4 cursor-pointer">重設篩選</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="handbook-list" class="space-y-4">
+        <!-- 動態載入手冊條目 -->
       </div>
     </section>
 
@@ -561,30 +696,70 @@
       }
     }
 
-    // 嘗試自動載入外部完整 JSON（若使用者後續把 data/tarot_78.json 放入資料夾會自動升級）
-    async function initDatabases() {
-      let loadedExternal = 0;
-      try {
-        const resT = await fetch('./data/tarot_78.json');
-        if (resT.ok) {
-          const dataT = await resT.json();
-          if (Array.isArray(dataT) && dataT.length > 0) {
-            tarotDeck = dataT;
-            loadedExternal++;
-          }
-        }
-      } catch (e) { /* 本機 file:// 或尚未建立外部檔案時靜默使用內建範例 */ }
+    const DEFAULT_MANIFEST = {
+      version: "1.0",
+      decks: [
+        { id: "rainbow", name: "每日彩虹", icon: "🌈", type: "rainbow", data_file: "./data/rainbow_245.json", enabled: true, built_in_tab: true },
+        { id: "tarot", name: "塔羅解惑", icon: "🔮", type: "tarot", data_file: "./data/tarot_78.json", image_base: "./assets/tarot/", enabled: true, built_in_tab: true }
+      ]
+    };
 
+    let decksManifest = DEFAULT_MANIFEST;
+    const customDecks = {};      // id -> { meta, cards, currentDraw }
+    const customTabIds = [];     // ['custom-xxx', ...]
+
+    // 嘗試透過 data/decks_manifest.json 總目錄註冊表自動載入所有牌組
+    async function initDatabases() {
       try {
-        const resR = await fetch('./data/rainbow_245.json');
-        if (resR.ok) {
-          const dataR = await resR.json();
-          if (Array.isArray(dataR) && dataR.length > 0) {
-            rainbowDeck = dataR;
-            loadedExternal++;
+        const resM = await fetch('./data/decks_manifest.json');
+        if (resM.ok) {
+          const manifestData = await resM.json();
+          if (manifestData && Array.isArray(manifestData.decks)) {
+            decksManifest = manifestData;
           }
         }
-      } catch (e) { /* 靜默使用內建範例 */ }
+      } catch (e) { /* 本機 file:// 或尚未建立 manifest 時使用預設設定 */ }
+
+      let loadedExternal = 0;
+      const enabledDecks = (decksManifest.decks || []).filter(d => d.enabled !== false);
+
+      for (const deckMeta of enabledDecks) {
+        if (deckMeta.type === 'tarot') {
+          try {
+            const resT = await fetch(deckMeta.data_file || './data/tarot_78.json');
+            if (resT.ok) {
+              const dataT = await resT.json();
+              if (Array.isArray(dataT) && dataT.length > 0) {
+                tarotDeck = dataT;
+                loadedExternal++;
+              }
+            }
+          } catch (e) { /* 靜默使用內建範例 */ }
+        } else if (deckMeta.type === 'rainbow') {
+          try {
+            const resR = await fetch(deckMeta.data_file || './data/rainbow_245.json');
+            if (resR.ok) {
+              const dataR = await resR.json();
+              if (Array.isArray(dataR) && dataR.length > 0) {
+                rainbowDeck = dataR;
+                loadedExternal++;
+              }
+            }
+          } catch (e) { /* 靜默使用內建範例 */ }
+        } else if (!deckMeta.built_in_tab && deckMeta.data_file) {
+          try {
+            const resC = await fetch(deckMeta.data_file);
+            if (resC.ok) {
+              const dataC = await resC.json();
+              if (Array.isArray(dataC) && dataC.length > 0) {
+                customDecks[deckMeta.id] = { meta: deckMeta, cards: dataC, currentDraw: null };
+                mountCustomDeckUI(deckMeta, dataC);
+                loadedExternal++;
+              }
+            }
+          } catch (e) { /* 靜默略過無法讀取的自訂牌組 */ }
+        }
+      }
 
       const badge = document.getElementById('data-status-badge');
       if (badge && loadedExternal > 0) {
@@ -616,17 +791,24 @@
     // 3. 分頁切換邏輯
     // =========================================================================
     function switchTab(tabName) {
-      ['rainbow', 'tarot', 'journal'].forEach(name => {
-        document.getElementById(`view-${name}`).classList.add('hidden');
+      const allTabs = ['rainbow', 'tarot', 'handbook', 'journal', ...customTabIds];
+      allTabs.forEach(name => {
+        const viewEl = document.getElementById(`view-${name}`);
         const btn = document.getElementById(`tab-btn-${name}`);
-        btn.className = 'tab-btn flex-1 sm:flex-initial px-4 py-2 rounded-lg text-sm font-medium transition-all text-[#f5f2eb]/60 hover:text-[#f5f2eb] border border-transparent cursor-pointer';
+        if (viewEl) viewEl.classList.add('hidden');
+        if (btn) btn.className = 'tab-btn flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-sm font-medium transition-all text-[#f5f2eb]/60 hover:text-[#f5f2eb] border border-transparent cursor-pointer';
       });
 
-      document.getElementById(`view-${tabName}`).classList.remove('hidden');
+      const activeView = document.getElementById(`view-${tabName}`);
       const activeBtn = document.getElementById(`tab-btn-${tabName}`);
-      activeBtn.className = 'tab-btn flex-1 sm:flex-initial px-4 py-2 rounded-lg text-sm font-medium transition-all bg-[#d4af37]/15 text-[#d4af37] border border-[#d4af37]/40 cursor-pointer';
+      if (activeView) activeView.classList.remove('hidden');
+      if (activeBtn) activeBtn.className = 'tab-btn flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-sm font-medium transition-all bg-[#d4af37]/15 text-[#d4af37] border border-[#d4af37]/40 cursor-pointer';
 
       if (tabName === 'journal') renderJournal();
+      if (tabName === 'handbook') {
+        renderHandbookSubfilters();
+        renderHandbook();
+      }
     }
 
     // =========================================================================
@@ -914,6 +1096,17 @@
               <p class="text-sm text-[#f5f2eb]/60">心情備註：${entry.mood}</p>
             </div>
           `;
+        } else if (entry.type === 'custom') {
+          return `
+            <div class="glass-panel rounded-xl p-5 border-l-4 border-[#d4af37]">
+              <div class="flex items-center justify-between text-sm text-[#f5f2eb]/60 mb-2">
+                <span class="font-medium text-[#d4af37]">${entry.deckIcon || '✦'} ${entry.deckName} · ${entry.card.category || '覺察指引'}</span>
+                <span>${dateStr}</span>
+              </div>
+              <p class="font-serif-tc text-base tracking-widest text-[#f5f2eb] mb-1.5">${entry.card.title || entry.card.affirmation || ''}</p>
+              <p class="text-sm text-[#f5f2eb]/60">提問備註：${entry.mood}</p>
+            </div>
+          `;
         } else {
           const summary = entry.cards.map(c => `${c.position.split(' ')[0]}【${c.card.name_zh}${c.isReversed ? '逆' : '正'}】`).join(' · ');
           return `
@@ -941,6 +1134,8 @@
         const d = new Date(entry.timestamp).toLocaleString('zh-TW');
         if (entry.type === 'rainbow') {
           md += `### [${d}] 🌈 每日彩虹卡（${entry.card.color_name}）\n- **當下主題**：${entry.mood}\n- **肯定句**：「${entry.card.affirmation}」\n- **教練提問**：${entry.card.coaching_prompt}\n\n`;
+        } else if (entry.type === 'custom') {
+          md += `### [${d}] ${entry.deckIcon || '✦'} ${entry.deckName}\n- **當下主題**：${entry.mood}\n- **牌卡**：${entry.card.title || ''}\n- **含義／肯定句**：${entry.card.meaning || entry.card.affirmation || ''}\n- **教練提問**：${entry.card.coaching_prompt || ''}\n\n`;
         } else {
           md += `### [${d}] 🔮 塔羅解惑（${entry.spreadName}）\n- **提問**：${entry.question}\n`;
           entry.cards.forEach(c => {
@@ -969,7 +1164,334 @@
     }
 
     // =========================================================================
-    // 7. 工具函式
+    // 7. 牌義手冊與列印 PDF（搜尋、篩選、百科渲染）
+    // =========================================================================
+    let handbookDeckFilter = 'all';     // 'all' | 'tarot' | 'rainbow'
+    let handbookSubFilter = 'all';      // tarot: 'all' | 'major' | '火' | '水' | '風' | '土'; rainbow: 'all' | 'red'..'violet'
+    let handbookSearchQuery = '';
+
+    const TAROT_SUBFILTERS = [
+      { id: 'all', label: '全部塔羅' },
+      { id: 'major', label: '大阿爾克那（大牌）' },
+      { id: '火', label: '火元素（權杖）' },
+      { id: '水', label: '水元素（聖杯）' },
+      { id: '風', label: '風元素（寶劍）' },
+      { id: '土', label: '土元素（錢幣）' }
+    ];
+
+    const RAINBOW_SUBFILTERS = [
+      { id: 'all', label: '全部脈輪' },
+      { id: 'red', label: '紅（海底輪）' },
+      { id: 'orange', label: '橙（臍輪）' },
+      { id: 'yellow', label: '黃（太陽神經叢）' },
+      { id: 'green', label: '綠（心輪）' },
+      { id: 'blue', label: '藍（喉輪）' },
+      { id: 'indigo', label: '靛（眉心輪）' },
+      { id: 'violet', label: '紫（頂輪）' }
+    ];
+
+    function setHandbookDeck(deckType) {
+      handbookDeckFilter = deckType;
+      handbookSubFilter = 'all';
+      document.querySelectorAll('.hdeck-btn').forEach(btn => {
+        const active = btn.dataset.hdeck === deckType;
+        btn.className = active
+          ? 'hdeck-btn px-3 py-1.5 rounded-lg text-xs font-medium transition-all cursor-pointer bg-[#d4af37]/20 text-[#d4af37] border border-[#d4af37]/40'
+          : 'hdeck-btn px-3 py-1.5 rounded-lg text-xs font-medium transition-all cursor-pointer text-[#f5f2eb]/60 hover:text-[#f5f2eb] border border-transparent';
+      });
+      renderHandbookSubfilters();
+      renderHandbook();
+    }
+
+    function setHandbookSubfilter(subId) {
+      handbookSubFilter = subId;
+      renderHandbookSubfilters();
+      renderHandbook();
+    }
+
+    function setHandbookSearch(val) {
+      handbookSearchQuery = (val || '').trim().toLowerCase();
+      renderHandbook();
+    }
+
+    function resetHandbookFilters() {
+      handbookDeckFilter = 'all';
+      handbookSubFilter = 'all';
+      handbookSearchQuery = '';
+      const input = document.getElementById('handbook-search-input');
+      if (input) input.value = '';
+      setHandbookDeck('all');
+    }
+
+    function renderHandbookSubfilters() {
+      const container = document.getElementById('handbook-subfilters');
+      if (!container) return;
+
+      let filters = [];
+      if (handbookDeckFilter === 'tarot') {
+        filters = TAROT_SUBFILTERS;
+      } else if (handbookDeckFilter === 'rainbow') {
+        filters = RAINBOW_SUBFILTERS;
+      } else {
+        filters = [
+          { id: 'all', label: '全部類別' },
+          ...TAROT_SUBFILTERS.slice(1),
+          ...RAINBOW_SUBFILTERS.slice(1)
+        ];
+      }
+
+      container.innerHTML = filters.map(f => {
+        const active = handbookSubFilter === f.id;
+        const cls = active
+          ? 'px-3 py-1 rounded-full text-xs font-medium bg-[#d4af37]/20 text-[#d4af37] border border-[#d4af37]/45 cursor-pointer transition-all'
+          : 'px-3 py-1 rounded-full text-xs font-medium bg-[#070709] text-[#f5f2eb]/65 hover:text-[#f5f2eb] border border-[#d4af37]/20 cursor-pointer transition-all';
+        return `<button type="button" onclick="setHandbookSubfilter('${f.id}')" class="${cls}">${f.label}</button>`;
+      }).join('');
+    }
+
+    function renderHandbook() {
+      const container = document.getElementById('handbook-list');
+      const countEl = document.getElementById('handbook-result-count');
+      if (!container) return;
+
+      const q = handbookSearchQuery;
+      const isRainbowSub = ['red', 'orange', 'yellow', 'green', 'blue', 'indigo', 'violet'].includes(handbookSubFilter);
+      const isTarotSub = ['major', '火', '水', '風', '土'].includes(handbookSubFilter);
+
+      let tarotItems = [];
+      if (handbookDeckFilter === 'all' || handbookDeckFilter === 'tarot') {
+        if (!isRainbowSub) {
+          tarotItems = tarotDeck.filter(c => {
+            if (handbookSubFilter === 'major' && !(c.arcana === 'major' || c.id <= 21)) return false;
+            if (['火', '水', '風', '土'].includes(handbookSubFilter) && c.element !== handbookSubFilter) return false;
+            if (!q) return true;
+            const hay = [
+              c.name_zh, c.name_en, c.code, c.element,
+              ...(c.upright?.keywords || []), c.upright?.traditional, c.upright?.coaching_prompt,
+              ...(c.reversed?.keywords || []), c.reversed?.traditional, c.reversed?.coaching_prompt
+            ].join(' ').toLowerCase();
+            return hay.includes(q);
+          });
+        }
+      }
+
+      let rainbowItems = [];
+      if (handbookDeckFilter === 'all' || handbookDeckFilter === 'rainbow') {
+        if (!isTarotSub) {
+          rainbowItems = rainbowDeck.filter(r => {
+            if (isRainbowSub && r.color_code !== handbookSubFilter) return false;
+            if (!q) return true;
+            const hay = [
+              r.color_name, r.color_code, r.theme, r.affirmation, r.coaching_prompt, `#${r.id}`
+            ].join(' ').toLowerCase();
+            return hay.includes(q);
+          });
+        }
+      }
+
+      const total = tarotItems.length + rainbowItems.length;
+      if (countEl) {
+        countEl.textContent = `顯示 ${total} 筆資料（塔羅 ${tarotItems.length} 張 · 彩虹光語 ${rainbowItems.length} 句）`;
+      }
+
+      if (total === 0) {
+        container.innerHTML = `<div class="glass-panel rounded-2xl p-10 text-center text-base text-[#f5f2eb]/60">找不到符合「${handbookSearchQuery}」的牌卡資料，請嘗試其他關鍵字或重設篩選。</div>`;
+        return;
+      }
+
+      const parts = [];
+
+      if (tarotItems.length > 0) {
+        parts.push(`<div class="pt-2"><h3 class="font-serif-tc text-lg font-bold tracking-widest text-[#d4af37] mb-3">🔮 偉特塔羅雙軌牌義（${tarotItems.length} 張）</h3><div class="space-y-4">`);
+        tarotItems.forEach(c => {
+          const arcanaLabel = (c.arcana === 'major' || c.id <= 21) ? '大阿爾克那' : '小阿爾克那';
+          parts.push(`
+            <article class="handbook-item glass-panel rounded-2xl p-5 sm:p-6 space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[#d4af37]/15">
+                <div class="flex items-center gap-3">
+                  <span class="handbook-badge text-xs font-semibold px-2.5 py-1 rounded-lg bg-[#d4af37]/15 text-[#d4af37] border border-[#d4af37]/30">No.${String(c.id).padStart(2, '0')} · ${c.code}</span>
+                  <h4 class="font-serif-tc text-xl font-bold tracking-widest text-[#f5f2eb]">${c.name_zh} <span class="handbook-muted text-sm font-normal text-[#f5f2eb]/55">/ ${c.name_en}</span></h4>
+                </div>
+                <span class="handbook-muted text-xs text-[#f5f2eb]/65">${arcanaLabel} · 元素：${c.element || '—'}</span>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="handbook-prompt-box p-4 rounded-xl bg-[#070709] border border-[#d4af37]/20 space-y-2">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-xs font-semibold text-[#d4af37] tracking-wider">▲ 正位解析</span>
+                    <span class="handbook-muted text-xs text-[#f5f2eb]/60">${(c.upright?.keywords || []).join(' · ')}</span>
+                  </div>
+                  <p class="text-sm text-[#f5f2eb]/85 leading-relaxed">${c.upright?.traditional || ''}</p>
+                  <p class="text-sm text-[#f5f2eb] leading-relaxed pt-1 border-t border-[#d4af37]/10"><span class="text-[#d4af37] font-semibold">◈ 教練提問：</span>${c.upright?.coaching_prompt || ''}</p>
+                </div>
+                <div class="handbook-prompt-box p-4 rounded-xl bg-[#070709] border border-rose-500/20 space-y-2">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-xs font-semibold text-rose-300 tracking-wider">▼ 逆位解析</span>
+                    <span class="handbook-muted text-xs text-[#f5f2eb]/60">${(c.reversed?.keywords || []).join(' · ')}</span>
+                  </div>
+                  <p class="text-sm text-[#f5f2eb]/85 leading-relaxed">${c.reversed?.traditional || ''}</p>
+                  <p class="text-sm text-[#f5f2eb] leading-relaxed pt-1 border-t border-rose-500/15"><span class="text-rose-300 font-semibold">◈ 教練提問：</span>${c.reversed?.coaching_prompt || ''}</p>
+                </div>
+              </div>
+            </article>
+          `);
+        });
+        parts.push(`</div></div>`);
+      }
+
+      if (rainbowItems.length > 0) {
+        parts.push(`<div class="pt-4"><h3 class="font-serif-tc text-lg font-bold tracking-widest text-[#d4af37] mb-3">🌈 彩虹卡七脈輪光語（${rainbowItems.length} 句）</h3><div class="grid grid-cols-1 md:grid-cols-2 gap-4">`);
+        rainbowItems.forEach(r => {
+          const accent = (r.hex_gradient && r.hex_gradient[0]) || '#d4af37';
+          parts.push(`
+            <article class="handbook-item glass-panel rounded-xl p-5 border-l-4 space-y-2.5" style="border-left-color: ${accent}">
+              <div class="flex items-center justify-between text-xs">
+                <span class="handbook-badge px-2.5 py-0.5 rounded bg-[#070709] text-[#f5f2eb]/85 border border-[#d4af37]/25">${r.color_name}</span>
+                <span class="handbook-muted text-[#f5f2eb]/50">#${String(r.id).padStart(3, '0')} · ${r.theme}</span>
+              </div>
+              <p class="font-serif-tc text-base tracking-widest text-[#f5f2eb] leading-relaxed">「${r.affirmation}」</p>
+              <p class="handbook-prompt-box text-sm text-[#f5f2eb]/85 bg-[#070709] p-3 rounded-lg border border-[#d4af37]/15 leading-relaxed"><span class="text-[#d4af37] font-semibold">◈ 教練提問：</span>${r.coaching_prompt}</p>
+            </article>
+          `);
+        });
+        parts.push(`</div></div>`);
+      }
+
+      container.innerHTML = parts.join('');
+    }
+
+    function printHandbook() {
+      renderHandbookSubfilters();
+      renderHandbook();
+      window.print();
+    }
+
+    // =========================================================================
+    // 8. 多牌組通用擴充架構（由 decks_manifest.json 動態掛載自訂牌組）
+    // =========================================================================
+    function mountCustomDeckUI(deckMeta, cards) {
+      const tabId = `custom-${deckMeta.id}`;
+      if (customTabIds.includes(tabId)) return;
+      customTabIds.push(tabId);
+
+      const nav = document.getElementById('main-nav');
+      const journalBtn = document.getElementById('tab-btn-journal');
+      if (nav && journalBtn) {
+        const btn = document.createElement('button');
+        btn.id = `tab-btn-${tabId}`;
+        btn.className = 'tab-btn flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-sm font-medium transition-all text-[#f5f2eb]/60 hover:text-[#f5f2eb] border border-transparent cursor-pointer';
+        btn.textContent = `${deckMeta.icon || '✦'} ${deckMeta.name}`;
+        btn.onclick = () => switchTab(tabId);
+        nav.insertBefore(btn, journalBtn);
+      }
+
+      const mainEl = document.querySelector('main');
+      if (mainEl) {
+        const section = document.createElement('section');
+        section.id = `view-${tabId}`;
+        section.className = 'custom-deck-view hidden space-y-8';
+        section.innerHTML = `
+          <div class="glass-panel rounded-2xl p-6 sm:p-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+              <div>
+                <h2 class="font-serif-tc text-2xl text-[#f5f2eb] font-bold tracking-widest">${deckMeta.icon || '✦'} ${deckMeta.full_name || deckMeta.name}</h2>
+                <p class="text-base text-[#f5f2eb]/70 mt-2 leading-relaxed">${deckMeta.description || '靜心默想你的提問，抽取一張專屬指引卡。'}（共 ${cards.length} 張）</p>
+              </div>
+              <button onclick="drawCustomCard('${deckMeta.id}')" class="shrink-0 px-6 py-3 rounded-xl bg-gradient-to-r from-[#e3c35c] to-[#d4af37] text-[#070709] font-semibold text-base shadow-lg shadow-[#d4af37]/15 hover:brightness-105 active:scale-[0.98] transition-all cursor-pointer">
+                ✦ 抽取${deckMeta.name}
+              </button>
+            </div>
+            <div class="mt-6 pt-6 border-t border-[#d4af37]/15">
+              <input type="text" id="custom-mood-${deckMeta.id}" placeholder="（選填）記下此刻的提問或想覺察的主題..." class="w-full bg-[#070709] border border-[#d4af37]/25 rounded-xl px-4 py-3 text-base text-[#f5f2eb] placeholder-[#f5f2eb]/35 focus:outline-none focus:border-[#d4af37]/60 transition-colors" />
+            </div>
+          </div>
+
+          <div id="custom-stage-${deckMeta.id}" class="hidden flex flex-col items-center space-y-8">
+            <div class="w-full max-w-sm h-[25rem] perspective-1000 cursor-pointer" onclick="toggleCustomFlip('${deckMeta.id}')">
+              <div id="custom-inner-${deckMeta.id}" class="flip-card-inner">
+                <div class="flip-card-front card-back-pattern flex flex-col items-center justify-center p-8 text-center">
+                  <span class="text-3xl text-[#d4af37] mb-3">${deckMeta.icon || '✦'}</span>
+                  <p class="font-serif-tc text-[#f5f2eb] tracking-widest text-base">點擊翻開指引卡</p>
+                </div>
+                <div id="custom-face-${deckMeta.id}" class="flip-card-back glass-panel gold-border p-7 flex flex-col justify-between bg-[#0e0e12]">
+                  <div class="flex items-center justify-between text-xs text-[#f5f2eb]/60">
+                    <span id="custom-cat-${deckMeta.id}" class="px-2.5 py-0.5 rounded bg-[#d4af37]/15 text-[#d4af37] border border-[#d4af37]/30">指引</span>
+                    <span id="custom-id-${deckMeta.id}">#001</span>
+                  </div>
+                  <div class="my-auto py-4 text-center space-y-3">
+                    <h3 id="custom-title-${deckMeta.id}" class="font-serif-tc text-2xl font-bold tracking-widest text-[#f5f2eb]"></h3>
+                    <p id="custom-meaning-${deckMeta.id}" class="text-sm sm:text-base text-[#f5f2eb]/80 leading-relaxed"></p>
+                  </div>
+                  <div class="pt-3 border-t border-[#d4af37]/15 text-xs text-[#d4af37]/80 text-center">${deckMeta.full_name || deckMeta.name}</div>
+                </div>
+              </div>
+            </div>
+
+            <div id="custom-coaching-${deckMeta.id}" class="hidden w-full max-w-xl glass-panel gold-border rounded-2xl p-6 sm:p-7 space-y-4">
+              <div class="text-[#d4af37] text-sm font-semibold tracking-widest uppercase">◈ 心理教練微提問</div>
+              <p id="custom-prompt-${deckMeta.id}" class="text-[#f5f2eb] text-base sm:text-lg leading-relaxed"></p>
+              <div class="pt-4 flex flex-wrap items-center justify-between gap-3 border-t border-[#d4af37]/15">
+                <span class="text-sm text-[#d4af37]/85">✓ 已自動收入覺察日記</span>
+                <button onclick="copyCustomPrompt('${deckMeta.id}')" class="text-sm px-4 py-2 rounded-lg bg-[#070709] hover:bg-[#d4af37]/10 text-[#d4af37] border border-[#d4af37]/30 transition-colors cursor-pointer">
+                  📋 複製提問去問 Gemini
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+        mainEl.appendChild(section);
+      }
+    }
+
+    function drawCustomCard(deckId) {
+      const ctx = customDecks[deckId];
+      if (!ctx || !ctx.cards.length) return;
+      const card = ctx.cards[secureRandomInt(ctx.cards.length)];
+      const mood = (document.getElementById(`custom-mood-${deckId}`)?.value || '').trim();
+      ctx.currentDraw = {
+        type: 'custom',
+        deckId: deckId,
+        deckName: ctx.meta.full_name || ctx.meta.name,
+        deckIcon: ctx.meta.icon || '✦',
+        timestamp: new Date().toISOString(),
+        mood: mood || '日常覺察探索',
+        card: card,
+        saved: false
+      };
+
+      document.getElementById(`custom-inner-${deckId}`).classList.remove('is-flipped');
+      document.getElementById(`custom-coaching-${deckId}`).classList.add('hidden');
+      document.getElementById(`custom-cat-${deckId}`).textContent = card.category || card.theme || '覺察指引';
+      document.getElementById(`custom-id-${deckId}`).textContent = `#${String(card.id).padStart(3, '0')}`;
+      document.getElementById(`custom-title-${deckId}`).textContent = card.title || card.name_zh || card.affirmation || '';
+      document.getElementById(`custom-meaning-${deckId}`).textContent = card.meaning || card.traditional || '';
+      document.getElementById(`custom-prompt-${deckId}`).textContent = card.coaching_prompt || '';
+      document.getElementById(`custom-stage-${deckId}`).classList.remove('hidden');
+    }
+
+    function toggleCustomFlip(deckId) {
+      const ctx = customDecks[deckId];
+      const inner = document.getElementById(`custom-inner-${deckId}`);
+      if (!inner || inner.classList.contains('is-flipped')) return;
+      inner.classList.add('is-flipped');
+      setTimeout(() => {
+        document.getElementById(`custom-coaching-${deckId}`)?.classList.remove('hidden');
+      }, 420);
+      if (ctx && ctx.currentDraw && !ctx.currentDraw.saved) {
+        saveToJournal(ctx.currentDraw);
+        ctx.currentDraw.saved = true;
+      }
+    }
+
+    function copyCustomPrompt(deckId) {
+      const ctx = customDecks[deckId];
+      if (!ctx || !ctx.currentDraw) return;
+      const { deckName, mood, card } = ctx.currentDraw;
+      const text = `我剛從「${deckName}」抽了一張牌做自我覺察：\n- 當下主題：${mood}\n- 牌卡名稱：${card.title || card.name_zh || ''}\n- 牌義/訊息：${card.meaning || card.affirmation || ''}\n- 教練提問：${card.coaching_prompt || ''}\n\n請以溫暖、務實且不說教的心理教練角度，幫我延伸梳理這張牌對我此刻的提醒，並給我一個具體小行動。`;
+      copyText(text);
+    }
+
+    // =========================================================================
+    // 9. 工具函式
     // =========================================================================
     function copyText(text) {
       navigator.clipboard.writeText(text).then(() => {
