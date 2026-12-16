@@ -1,0 +1,9 @@
+oracle-deck-app/
+├── index.html                  # 主程式（自動根據 decks_manifest.json 生成分頁或下拉選單）
+├── data/
+│   ├── decks_manifest.json     # 【牌組總目錄】登記目前有幾副牌卡、抽牌模式（單張/牌陣）、是否有圖檔
+│   ├── tarot_78.json           # 牌組 1：偉特塔羅（78張，支援正逆位 + 牌陣）
+│   ├── rainbow_245.json        # 牌組 2：彩虹光語卡（245張，純文字色光卡）
+│   └── custom_deck_xx.json     # 【未來新增】例如：OH卡、人類圖閘門卡、植物精靈卡（統一格式）
+└── assets/
+    └── custom_deck_xx/         # 若新牌組有圖片就放這；沒圖片就自動顯示文字/色光卡面
